@@ -1,0 +1,4 @@
+era,decisions,findings,per_10k,findings_incl_ai_wording,per_10k_incl_ai_wording,pct_sanctioned,pct_fabrication_wording,pct_court_says_ai,pct_pro_se_lower_bound
+pre_ai,7065144,4077,5.77,4078,5.77,1.1,5.3,0.0,1.7
+early_ai,202914,200,9.86,201,9.91,1.5,9.5,0.5,6.0
+ai_mainstream,631036,1231,19.51,1341,21.25,15.1,51.7,22.3,30.7

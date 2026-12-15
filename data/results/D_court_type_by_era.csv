@@ -1,0 +1,27 @@
+court_type,era,findings,decisions,per_10k,pct_sanctioned,pct_pro_se
+attorney general opinions,pre_ai,4,45921,0.87,0.0,0.0
+federal appellate,pre_ai,936,1669356,5.61,1.6,0.4
+federal appellate,early_ai,17,17333,9.81,0.0,0.0
+federal appellate,ai_mainstream,81,48039,16.86,19.8,12.8
+federal bankruptcy,pre_ai,108,75372,14.33,0.9,0.9
+federal bankruptcy,early_ai,2,1688,11.85,0.0,0.0
+federal bankruptcy,ai_mainstream,31,4338,71.46,14.3,34.3
+federal district,pre_ai,1066,777729,13.71,0.9,3.0
+federal district,early_ai,117,107452,10.89,1.7,9.4
+federal district,ai_mainstream,696,316519,21.99,12.9,36.4
+federal special,pre_ai,121,143179,8.45,2.5,4.1
+federal special,early_ai,3,2712,11.06,0.0,0.0
+federal special,ai_mainstream,19,14866,12.78,10.0,30.0
+other,pre_ai,17,32398,5.25,0.0,0.0
+other,early_ai,2,1151,17.38,0.0,0.0
+state appellate,pre_ai,1111,2855316,3.89,0.6,1.8
+state appellate,early_ai,46,58701,7.84,0.0,0.0
+state appellate,ai_mainstream,324,199477,16.24,17.5,27.0
+state specialty,pre_ai,11,47285,2.33,0.0,9.1
+state specialty,ai_mainstream,6,1520,39.47,42.9,28.6
+state supreme,pre_ai,662,1339495,4.94,1.2,0.6
+state supreme,early_ai,13,12870,10.10,0.0,0.0
+state supreme,ai_mainstream,62,29065,21.33,17.2,10.9
+state trial,pre_ai,41,106717,3.84,0.0,2.4
+state trial,early_ai,0,566,0.00,100.0,100.0
+state trial,ai_mainstream,12,8172,14.68,30.8,15.4

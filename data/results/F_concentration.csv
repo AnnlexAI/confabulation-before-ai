@@ -1,0 +1,22 @@
+court_type,era,findings,distinct_first_parties,top_first_party,top_n,top_share_pct
+federal bankruptcy,ai_mainstream,35,13,,23,65.7
+state specialty,ai_mainstream,7,4,,4,57.1
+federal district,ai_mainstream,750,297,,423,56.4
+other,pre_ai,17,9,united states,9,52.9
+state appellate,ai_mainstream,366,210,,128,35.0
+federal appellate,early_ai,17,13,united states,5,29.4
+federal appellate,ai_mainstream,86,57,,24,27.9
+state supreme,ai_mainstream,64,38,,16,25.0
+federal appellate,pre_ai,936,673,united states,152,16.2
+state trial,ai_mainstream,13,11,elam,2,15.4
+federal special,ai_mainstream,20,18,,3,15.0
+state appellate,early_ai,46,35,people,6,13.0
+state supreme,pre_ai,662,496,state,84,12.7
+state specialty,pre_ai,11,11,n.c. acupuncture licensing bd.,1,9.1
+state appellate,pre_ai,1111,837,,92,8.3
+state supreme,early_ai,13,13,"national union fire insurance company of pittsburgh, pa",1,7.7
+state trial,pre_ai,41,37,"",3,7.3
+federal district,pre_ai,1067,923,,65,6.1
+federal bankruptcy,pre_ai,108,105,in re moore,2,1.9
+federal district,early_ai,117,113,johnson,2,1.7
+federal special,pre_ai,121,119,stockton east water district,2,1.7

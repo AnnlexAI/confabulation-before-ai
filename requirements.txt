@@ -1,0 +1,4 @@
+# Versions installed in the environment that ran the study (Python 3.10.12).
+anthropic==0.83.0
+httpx==0.28.1
+psycopg2-binary==2.9.10

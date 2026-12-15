@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Confabulation Before AI: Court Findings of Misquoted and Nonexistent Legal Authority, 2000–2026"
+type: dataset
+authors:
+  - family-names: "[AUTHOR_FAMILY_NAME]"
+    given-names: "[AUTHOR_GIVEN_NAMES]"
+    affiliation: "Annlex Systems LLC"
+repository-code: "[REPO_URL]"
+url: "https://annlex.com/research/confabulation-before-ai/"
+license:
+  - MIT
+  - CC-BY-4.0
+version: "1.0"
+keywords:
+  - legal citations
+  - misquotation
+  - generative AI
+  - CourtListener

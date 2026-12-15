@@ -1,0 +1,16 @@
+# Secrets and local config
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Unreviewed drafts (review notes etc.) are never committed
+validation/*DRAFT*
+
+# Original working copies of the scripts
+src/
+
+# Files 03_sonnet_checker.py writes to the current directory
+sonnet_checker_last_batch.txt
+checker_disagreements.csv
