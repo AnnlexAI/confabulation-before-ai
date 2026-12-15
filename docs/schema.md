@@ -4,8 +4,8 @@ The study runs on stock CourtListener tables, loaded from CourtListener's bulk d
 
 - **CourtListener model source:** `cl/search/models.py` in [freelawproject/courtlistener](https://github.com/freelawproject/courtlistener), commit [`16c937bda21211b5ce26e6aac1233961beb3347e`](https://github.com/freelawproject/courtlistener/blob/16c937bda21211b5ce26e6aac1233961beb3347e/cl/search/models.py) (2026-12-14).
 - **Table names:** the models live in the `search` app (`cl.search`) and set no `db_table`, so Django names the tables `search_<model>`: `search_opinion`, `search_opinioncluster`, `search_docket`, `search_court`. Primary keys are `AutoField` (integer; `DEFAULT_AUTO_FIELD` in `cl/settings/django.py`), except `Court.id`, which is a `CharField`.
-- **Bulk data release:** [BULK_DATA_DATE]
-- **Study tables** (everything else the scripts read or write) live in the study schema (`STUDY_SCHEMA`, default `research`) and are created by the scripts. The exceptions are listed under "Study tables not created by these scripts" below.
+- **Bulk data:** loaded in fall 2026; the latest opinion in the study is dated September 23, 2026. The release date was not recorded, and the dev database has had later CourtListener updates loaded since, so the current counts there are not the study's.
+- **Study tables** (everything else the scripts read or write) live in the study schema (`STUDY_SCHEMA`, default `research`) and are created by the scripts. `sql/00_setup.sql` creates the ones the four steps read but don't create; see "Setup tables" below.
 
 ## Columns
 
@@ -79,7 +79,7 @@ The four `SS` overrides leave the type unchanged, since `SS` already maps to sta
 | — pre-AI | 7,092,768 | |
 | — early AI | 202,977 | |
 | — AI mainstream | 631,349 | |
-| Opinions searched | [N_OPINIONS] | |
+| Opinions searched | about 10.5 million | not recorded at the time; the study's figure |
 | Opinions with at least one search match | 21,266 | `research.misquote_candidates` |
 | Search hits (opinion × pattern) | 22,477 | `research.misquote_hits` |
 
@@ -100,19 +100,12 @@ Table D's denominators by court type and era:
 | state supreme | 1,339,495 | 12,870 | 29,065 |
 | state trial | 106,717 | 566 | 8,172 |
 
-## Study tables not created by these scripts
+## Setup tables
 
-Two inputs were built outside the four scripts. Anyone rerunning the study needs them:
+`sql/00_setup.sql` creates the study inputs that the four steps read but don't create. Run it after step 1, because step 1 drops and recreates `misquote_hits`:
 
-- **`decisions_per_year`** (`yr`, `decisions`), read by Tables A, B, C and G of `04_misquote_trends_final.sql`. An earlier analysis script, not included here, defines it as:
+- **`decisions_per_year`** (`yr`, `decisions`): decisions (clusters) with a filing date, by year, from `search_opinioncluster`. Tables A, B, C and G of `04_misquote_trends_final.sql` read it. It is created only if missing.
+- **`label_sample`** (`hit_id`, `verdict` = sampling stratum, `role` = Jev's role at the draw): the 50 hand-labeled hits. `03_sonnet_checker.py --set labeled` and `--set new` read it.
+- **Hand-label columns on `misquote_hits`:** `truth` (adjudicated), `truth_original`, `true_role` and `reviewed`, loaded from `validation/hand_labels.csv`. Hits are matched on (`opinion_id`, `pattern`).
 
-  ```sql
-  CREATE TABLE IF NOT EXISTS research.decisions_per_year AS
-  SELECT extract(year FROM date_filed)::int AS yr,
-         count(*)                           AS decisions
-  FROM search_opinioncluster
-  WHERE date_filed IS NOT NULL
-  GROUP BY 1;
-  ```
-
-- **`label_sample`** (the 50 hand-labeled hits) and the hand-label columns `truth`, `truth_original` and `true_role` on `misquote_hits`. `03_sonnet_checker.py --set labeled` and `--set new` read `label_sample`. See `validation/README.md`.
+Run against the study's own tables, the loader gives back all 50 labels and the `label_sample` rows exactly.

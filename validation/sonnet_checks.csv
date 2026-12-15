@@ -1,351 +1,351 @@
-opinion_id,cluster_id,match_pos,pattern,sample_stratum,jev_verdict,jev_role,hand_truth,sonnet_verdict,authority_type,sonnet_who,fabricated_authority,settings_version,sonnet_reason
-649,649,27803,distorted_quote,yes,yes,judge,,true,binding_law,judge,f,v1,The majority says the dissent distorts Alvarez's holding by citing only one portion and ignoring other factors underlying the conclusion.
-34731,34731,6408,mischaracterized_auth,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1,"The mischaracterization concerns the judicial officer's decision in the same case (record), not external legal authority."
-111364,111364,35593,mischaracterized_auth,,unsure,judge,t,true,binding_law,judge,f,v1,"The dissent asserts the majority ""mischaracterizes our precedents,"" a court-level statement about mischaracterized case law, though made by a dissenting justice."
-112331,112331,152507,mischaracterized_auth,unsure,unsure,judge,,true,binding_law,judge,f,v1,Dissent asserts the majority mischaracterized Lynch as an endorsement-in-context test; a judge's statement that a precedent was mischaracterized.
-112633,112633,17778,fake_authority,no,no,judge,,false,none,not_applicable,f,v1,"The ""fabricated quotations"" are quotes in a magazine article (factual record), not legal authority; the court makes no finding of misrepresented law."
-131148,131148,26580,mischaracterized_auth,unsure,unsure,government_civil,,true,binding_law,defendant_side,f,v2,"Court states Maryland mischaracterizes the arbitrators' Black-Jenkins Award (congressionally ratified boundary decision), which did not construe private rights under the 1785 Compact."
-146980,146980,22259,misquoted,,unsure,judge,t,true,binding_law,judge,f,v2,Dissent asserts the majority misquoted and mischaracterized the Court of Appeals' opinion and overlooked relevant authority; a judge's own finding about a judicial opinion.
-163685,163685,37530,misquoted,yes,yes,plaintiff_side,,true,binding_law,other_or_unclear,t,v1,"Court found Appellants' purported quotation from Cascade II was not in the decision, accused counsel of misrepresenting the law, and ordered a show-cause on sanctions."
-195651,195651,22060,fake_authority,no,no,plaintiff_side,,false,none,not_applicable,f,v1,"""Phantom"" is used figuratively for an unnecessary post-trial prima facie argument; the court finds no misquotation or mischaracterization of authority."
-195880,195880,1777,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1,Footnote about misattribution of a Yogi Berra epigram; no legal authority was misquoted or mischaracterized.
-216097,216097,195690,fake_authority,unsure,unsure,judge,,false,none,not_applicable,f,v1,"Dissent's ""nonexistent Supreme Court precedent"" phrase argues no clearly established law exists under AEDPA; it is not a finding of misquoted or fabricated authority."
-272619,272619,23299,quote_out_of_context,unsure,unsure,judge,,false,record_or_testimony,not_applicable,f,v1,"Dissent criticizes the majority's selective quotation of record material (medical opinions, in-chambers discussions), not legal authority."
-277269,277269,2434,misquoted,no,no,prosecution,,false,record_or_testimony,not_applicable,f,v1,"The prosecutor misquoted witness testimony (record evidence) in closing argument, not legal authority."
-279622,279622,3253,fake_authority,no,no,plaintiff_side,,false,none,not_applicable,f,v1,"""Nonexistent decision of the board"" refers to a jurisdictional point (no board decision on the issue), not any misrepresented legal authority."
-286168,286168,11326,authority_not_exist,,no,judge,f,false,none,not_applicable,f,v1,Court reversed because the district court relied on facts outside the record; no misquoted or nonexistent legal authority is found.
-374329,374329,6425,distorted_quote,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1,"Court states Mitchell's argument distorts the holding of Dallas Electric, a case, and explains the actual holding."
-389201,389201,37114,misstated_auth,yes,yes,government_civil,,true,binding_law,government_civil,f,v1,"Court states the EPA's citation of Dayton Power v. EPA ""seriously misstates the holding"" and explains the actual holding."
-409449,409449,58264,quote_out_of_context,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1,Court says Peter Kiewit sentence is quoted out of context and does not stand for the exclusive-jurisdiction proposition for which defendants cite it.
-412736,412736,447,misquoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v2,"Court recounts finding that plaintiff's counsel misquoted precedent by omitting a sentence supporting defendant, and treats it as a dereliction without rejecting it."
-435831,435831,28201,quote_out_of_context,no,no,criminal_defense,,false,none,not_applicable,f,v1,"The court only observes that a sentencing statement read out of context might seem to violate precedent, then finds no error; no misrepresentation of legal authority is found."
-469051,469051,29509,quote_out_of_context,unsure,unsure,plaintiff_side,,true,agency_guidance,plaintiff_side,f,v2,Court finds petitioners took NRC staff memorandum language out of context and substantially mischaracterized the staff's views on regulatory interpretation.
-478404,478404,28857,misstated_auth,,yes,defendant_side,t,true,binding_law,defendant_side,f,v1,"The court states that Ford and the UAW's contention misstates the holding of the Supreme Court's J.I. Case decision, explaining what Case actually held."
-537661,537661,23024,misquoted,no,no,judge,,false,record_or_testimony,not_applicable,f,v1,"The ALJ misquoted a doctor's medical report (300 feet as thirty feet), which is record evidence, not legal authority."
-565290,565290,8903,mischaracterized_auth,,yes,plaintiff_side,t,true,binding_law,plaintiff_side,f,v1,The Ninth Circuit states the plaintiffs mischaracterize its holding in Pelleport and explains why the plaintiffs' reading is wrong.
-584230,584230,15519,authority_not_exist,unsure,unsure,plaintiff_side,,unsure,binding_law,plaintiff_side,f,v1,"Court recites Indiana Bell's claim that the brief's quoted passage isn't in the cited case and notes no reply, but doesn't clearly adopt the finding itself."
-591041,591041,2499,quote_out_of_context,yes,yes,judge,,false,none,not_applicable,f,v1,The appellate court says the district court took a passage from its own earlier opinion in the same case out of context and misapplied the new-trial standard; this is not a misrepresentation of external legal authority.
-657210,657210,52054,fake_authority,unsure,unsure,judge,,false,none,not_applicable,f,v1,"The phrase concerns scanty evidence of government inducement in an entrapment case, not misrepresented legal authority."
-678894,678894,12138,quote_out_of_context,,yes,criminal_defense,t,true,binding_law,criminal_defense,f,v1,"Court states that appellant's counsel quoted Bruce out of context and interpreted it in an absurd way, mischaracterizing the holding regarding Rule 11(e)(1)."
-679500,679500,71797,misquoted,no,no,judge,,false,none,not_applicable,f,v1,"The matched phrase is a quotation from Palermo about the Jencks Act's legislative history, used in an unrelated sense; the court finds no misrepresentation of legal authority."
-696200,696200,3548,mischaracterized_auth,unsure,unsure,plaintiff_side,,false,record_or_testimony,not_applicable,f,v1,"The court found MacLeod mischaracterized the Commission's decision in this same case (the agency ruling under review), not a case, statute or regulation as legal authority."
-763123,763123,11743,quote_out_of_context,yes,yes,other_or_unclear,,false,none,not_applicable,f,v2,"Court found an ALJ's order misleading for omitting the appeal deadline, though technically accurate; this concerns a court order's content, not a misquoted or mischaracterized legal authority."
-769399,769399,41461,mischaracterized_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,Court states NGS mischaracterizes Metropolitan Life v. Marsh as an ERISA fiduciary suit against a beneficiary when it was actually an interpleader action.
-817790,817790,37482,selectively_quoted,yes,yes,defendant_side,,true,binding_law,government_civil,f,v1,"Court found Defendant selectively quoted 19 U.S.C. § 1677f-1(c)(1), omitting the ""general rule"" context and implying it limits Commerce to weighted average margins."
-817999,817999,125965,mischaracterized_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,"The court merely recounts the Government's argument that SMUD mischaracterized holdings, without itself endorsing the finding in this excerpt."
-839980,839980,27011,selectively_quoted,unsure,unsure,judge,,true,secondary_source,judge,f,v2,"Majority states the dissent selectively quotes one of five Black's Law Dictionary meanings of ""occupancy"" to support equating occupy with use, ignoring the first definition; borderline mischaracterization."
-854972,854972,59040,misquoted,unsure,unsure,government_civil,,false,private_document,not_applicable,f,v1,"The misquoted material is language from a procurement solicitation, a record/contract-type document rather than legal authority."
-864006,864006,10089,misrepresented_auth,,yes,plaintiff_side,t,true,binding_law,defendant_side,f,v1,The court states the Estate's argument clearly misrepresented the holding of McDuff v. State and explains the actual holding.
-868012,868012,13848,omitted_from_quotation,no,no,other_or_unclear,,false,none,not_applicable,f,v1,The matched text is a footnote about omitted quotation marks in policy quotations; no finding of misrepresented legal authority.
-874850,874850,31396,mischaracterized_auth,yes,yes,criminal_defense,,true,binding_law,plaintiff_side,f,v1,The court agrees with the State's reading and finds that petitioner Pizzuto mischaracterized the holding in Sivak.
-889194,889194,26964,misrepresented_auth,yes,yes,judge,,true,binding_law,judge,f,v1,"The majority states the dissent misrepresents the holding of Jim's Excavating Service, a case, which is a court finding of mischaracterized authority."
-1037723,1037723,12772,misquoted,no,no,plaintiff_side,,false,none,not_applicable,f,v1,"The ""misquotation"" refers to a pipeline company's alleged statements about repair times, which is a factual claim and not misquoted legal authority."
-1053138,1053138,4626,misquoted,unsure,unsure,prosecution,,false,none,not_applicable,f,v1,The court only recounts the petitioner's accusation that the State misquoted the law; it makes no finding of misrepresentation.
-1124518,1124518,66142,mischaracterized_auth,yes,yes,judge,,true,binding_law,judge,f,v1,"Dissent's footnote states the U.S. Supreme Court in Will mischaracterized the holding of Uberoi, a case about the university rather than the state."
-1160658,1160658,9819,fake_authority,no,no,criminal_defense,,false,none,not_applicable,f,v1,The phrase concerns a hypothetical oppressive application of a statute; the court makes no finding of misrepresented authority.
-1190972,1190972,4750,misquoted,no,no,defendant_side,,false,none,not_applicable,f,v1,"Phrase concerns misquotation of carrier tariff rates in a Supreme Court quote on filed-rate doctrine, not misrepresentation of legal authority."
-1219473,1219473,74765,mischaracterized_auth,unsure,unsure,judge,,true,binding_law,judge,f,v1,"The dissent asserts the majority mischaracterizes the holding in Williamson v. Bennett as dicta, a judge-on-judge mischaracterization of case authority."
-1237839,1237839,19953,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"Matched phrase is from a private tax agreement clause about the county treasurer misquoting assessments, not misrepresentation of legal authority."
-1276786,1276786,65674,quote_out_of_context,yes,yes,judge,,unsure,binding_law,judge,f,v1,Majority says dissent quotes Abebe out of context but concedes quotes are accurate and merely irrelevant; borderline mischaracterization finding.
-1311326,1311326,3019,misstated_auth,yes,yes,judge,,true,binding_law,judge,f,v1,"Appellate court expressly finds the trial court's order misstates the holding in Migliore, a case, though it affirms on other grounds."
-1341451,1341451,6450,fake_authority,no,no,judge,,false,none,not_applicable,f,v1,"The phrase ""nonexistent in this case"" refers to the absence of a compensable occurrence on the facts; the court finds no misquoted or fabricated legal authority."
-1368730,1368730,9805,misstated_auth,,yes,judge,t,true,binding_law,judge,f,v1,Appellate court states the trial court misstated the law by holding Riche inapplicable and invoking the exclusionary rule in a civil license revocation case.
-1379559,1379559,20267,authority_not_exist,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1,Phrase refers to reliance on a decision (Patterson) not yet existing at the time of employment; no misrepresentation of authority found.
-1404094,1404094,10696,mischaracterized_auth,unsure,unsure,judge,,true,binding_law,judge,f,v1,The majority states the dissent's characterization of Allen Kane's Major Dodge (a precedent case) and of the majority opinion has no basis in law and mischaracterizes both.
-1407698,1407698,34047,authority_not_exist,unsure,unsure,prosecution,,true,binding_law,judge,f,v2,"Court found trial court relied on a statutory aggravator, (F)(8), that did not exist when the 1982 crimes occurred; state conceded the error."
-1424362,1424362,95411,distorted_quote,unsure,unsure,judge,,false,record_or_testimony,not_applicable,f,v1,"Dissent accuses the majority of distorting the trial testimony and record, not of misrepresenting any legal authority."
-1494721,1494721,29096,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1,The matched phrase is a quotation from Murphy about not deciding an imaginary case; no misrepresentation of authority is found.
-1514957,1514957,8330,misquoted,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,"The matched phrase only describes McCandless, another case's finding of misquoted precedent; this excerpt makes no finding of misrepresented authority by anyone in this case."
-1535418,1535418,43692,authority_not_exist,no,no,plaintiff_side,,false,record_or_testimony,not_applicable,f,v1,"The matched text is a footnote about differing handwriting in deposition exhibits (record evidence), not misrepresented legal authority."
-1539377,1539377,11592,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1,The court is interpreting note language (a private document) and finding no duty to update; no misrepresentation of legal authority is found.
-1576337,1576337,55189,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,"Court expressly found plaintiff misstated and misread the Supreme Court's holding in Lyons, and explained the actual holding."
-1637636,1637636,33821,misquoted,unsure,unsure,judge,,false,none,not_applicable,f,v1,"Defendant's claim that the judge misquoted a statute in the jury charge concerns a jury instruction as given, and the court appears to treat the ""that/the"" difference as trivial."
-1668848,1668848,4155,selectively_quoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,Court states Peplinski selectively quoted Fiumefreddo on de novo review while neglecting that the case also recognized deference to the trial court under Fehrman II.
-1687414,1687414,518,misstated_auth,yes,yes,judge,,true,binding_law,judge,f,v1,"Chief Justice's special concurrence states the Court of Criminal Appeals misstated Ex parte Monk's holding, wrongly describing an ""extensive right"" to discovery in capital cases."
-1753521,1753521,5369,mischaracterized_auth,unsure,unsure,criminal_defense,,false,none,not_applicable,f,v1,"The mischaracterization claim is the State's argument, recounted by the court without any finding that it is correct."
-1816153,1816153,3308,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,"Court only notes it is unclear why plaintiff cited a real case; no finding of misquotation, mischaracterization, or nonexistent authority."
-1858455,1858455,4645,misquoted,no,no,prosecution,,false,record_or_testimony,not_applicable,f,v1,"The misquote concerned a witness's trial testimony, not legal authority."
-1879020,1879020,38068,misquoted,,yes,judge,t,true,binding_law,judge,f,v1,"Court states in a footnote that the district court in Peltz misquoted § 546(b)(1)(A), adding the word ""any"" that is not in the statute."
-1925364,1925364,41415,mischaracterized_auth,yes,yes,government_civil,,true,binding_law,government_civil,f,v1,"The court itself states the Department mischaracterized the Commonwealth Court's holdings, which did not rely on a single factor, and explains why."
-1944959,1944959,10506,distorted_quote,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,"The court says the plaintiff's argument distorts the trial court's own holding in this case, which is not a misrepresentation of external legal authority."
-1969841,1969841,116796,misquoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,Court condemned plaintiffs' counsel for misrepresenting and misquoting a D. Mass. court's legal conclusions by deleting material language from within a quoted passage.
-2008788,2008788,94116,misquoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,"Court states plaintiff misquotes Moore, a Second Circuit case, by adding the word ""even"" to the quoted phrase."
-2029701,2029701,13937,misrepresented_auth,no,no,judge,,false,none,not_applicable,f,v1,"The appellate court rejects the accusation, concluding the board chairman did not misrepresent the BZA's authority under the statute or rules."
-2065408,2065408,20486,authority_not_exist,,no,other_or_unclear,f,false,none,not_applicable,f,v1,The court is quoting a prior case to support its statutory interpretation; no finding of misrepresented authority appears.
-2123366,2123366,18366,quote_out_of_context,yes,yes,plaintiff_side,,true,binding_law,defendant_side,f,v1,"Court states appellant's brief quotes out of context a prior court's statement about not deciding whether the Home policy covered sole negligence, mischaracterizing the case."
-2149467,2149467,7318,misrepresented_auth,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The phrase refers to prison guards misrepresenting their own official authority via badges, not any misquotation or mischaracterization of legal authority."
-2185897,2185897,99445,selectively_quoted,unsure,unsure,government_civil,,true,agency_guidance,government_civil,f,v1,"Court states the government selectively quoted the 2009 USCIS memo and explains the passage is inapplicable to El Badrawi, effectively finding the memo mischaracterized."
-2195781,2195781,17684,misquoted,,no,defendant_side,f,false,record_or_testimony,not_applicable,f,v1,"Hypothetical misquoting of trial evidence by counsel in argument; concerns the record, not legal authority, and the court makes no finding that it occurred."
-2225897,2225897,28023,mischaracterized_auth,,yes,defendant_side,t,true,binding_law,other_or_unclear,f,v1,
-2238795,2238795,7290,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1,The court merely distinguishes Lowe's facts from the record here; no finding that authority was misquoted or mischaracterized.
-2241815,2241815,9008,authority_not_exist,no,no,plaintiff_side,,false,none,not_applicable,f,v1,Court merely says plaintiff's foreign cases do not contradict the rule; no finding of misrepresented or nonexistent authority.
-2248798,2248798,35450,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,"The court itself states that Paterno misstates the holding of Beckley v. Reclamation Board, a real case, and explains the actual holding."
-2388915,2388915,24362,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The phrase ""misquotation of rates"" concerns carriers misquoting shipping rates in a Supreme Court quotation, not misrepresentation of legal authority."
-2420467,2420467,4930,misquoted,unsure,unsure,prosecution,,false,none,not_applicable,f,v1,The court merely recites defendant Karim's argument that the indictment misquotes FDA regulations; it makes no finding agreeing with the accusation.
-2422221,2422221,10674,misquoted,no,no,defendant_side,,false,record_or_testimony,not_applicable,f,v1,"The misquotation concerned deposition testimony (record evidence), not legal authority, and was only the Commission's accusation reported by the court."
-2422962,2422962,157138,authority_not_exist,yes,yes,criminal_defense,,true,binding_law,criminal_defense,f,v1,"Court found Lesko's argument disingenuous, saying he selectively quoted McCullah and ignored its actual holding, so the case does not support his proposition."
-2433503,2433503,66666,quote_out_of_context,,yes,defendant_side,t,true,binding_law,defendant_side,f,v1,Court states defendant quoted Landy out of context and mischaracterized it as a 10(b) non-customer holding when it addressed NYSE Rule 405 and standing.
-2433941,2433941,33949,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,"Court merely observes a cited case no longer reflects current Georgia law; no misquotation, mischaracterization, or nonexistent authority is found."
-2452405,2452405,28926,quote_out_of_context,unsure,unsure,judge,,true,binding_law,judge,f,v2,"The dissent states the majority takes quotations from Ex parte Hatch out of context and omits controlling facts, mischaracterizing that precedent."
-2466067,2466067,6352,misquoted,no,no,prosecution,,false,none,not_applicable,f,v1,"The objection that a question misquoted a witness concerns trial testimony, not legal authority."
-2491041,2491041,12798,fake_authority,,no,prosecution,f,false,none,not_applicable,f,v1,"The phrase ""non-existent in this case"" refers to the risk of pretrial incarceration, not to nonexistent or misrepresented legal authority."
-2501175,2501175,8058,misquoted,unsure,unsure,other_or_unclear,,false,none,not_applicable,f,v1,"""Misquoted the applicable rate"" is quoted case law about a utility misquoting a tariff rate to customers, not a misrepresentation of legal authority."
-2574877,2574877,32783,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The phrase describes a defendant's false affidavit in the underlying facts, not any misquoted or nonexistent legal authority."
-2580437,2580437,18908,misquoted,no,no,plaintiff_side,,false,record_or_testimony,not_applicable,f,v1,"The court found plaintiff's brief misquoted deposition testimony, which is record evidence, not legal authority."
-2598933,2598933,49571,mischaracterized_auth,yes,yes,judge,,true,binding_law,judge,f,v1,"The Nevada Supreme Court states that the Parkinson court mischaracterized Perri's holding and that Scott misstates the law, then explains the actual holding."
-2616663,2616663,19593,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1,Court merely assesses historical support for pueblo water rights doctrine; it does not find anyone misquoted or mischaracterized legal authority.
-2651289,2651289,46283,selectively_quoted,,no,defendant_side,f,false,record_or_testimony,not_applicable,f,v1,"The court found a distortion of the trial record (the trial court's ruling), not misrepresentation of legal authority."
-2747481,2747481,11324,authority_not_exist,no,no,prosecution,,false,none,not_applicable,f,v1,The court merely distinguishes Hughes and Bradford on their facts; no finding that anyone misrepresented legal authority.
-2774802,2774802,79131,misquoted,unsure,unsure,government_civil,,false,none,not_applicable,f,v1,The court merely recites CREED's sanctions accusation and declines sanctions without finding any misquotation or misrepresentation of authority.
-2783477,2783477,31108,misstated_auth,unsure,unsure,defendant_side,,true,binding_law,defendant_side,f,v1,"Court states appellants misstate the commission's holding, which it then explains, mischaracterizing a legal ruling."
-2820706,2820706,20148,mischaracterized_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,"The court states the Blythes' reading of Brazos River Authority ""mischaracterizes our precedent"" and explains what the case actually holds."
-2860631,2860631,3972,misquoted,no,no,prosecution,,false,record_or_testimony,not_applicable,f,v1,"The alleged misquotation concerns witness testimony (evidence), not legal authority."
-2878564,2878564,17123,misquoted,yes,yes,judge,,true,binding_law,judge,f,v1,"Court states the federal district court relied on a misquotation from Ringer (a Supreme Court case), also relied on by Southwest, and rejects its persuasiveness."
-2975626,2975626,33363,misstated_auth,yes,yes,judge,,true,binding_law,judge,f,v1,"The majority states the dissent misstates and misinterprets precedent, including misreading Chilcott, which is a court finding of mischaracterized case law."
-2975993,2975993,12163,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,"Court states plaintiff misstates Carpenter's holding, which affirmed summary judgment; the cited proposition was actually from the dissent."
-2990495,2990495,19439,selectively_quoted,no,no,defendant_side,,false,private_document,not_applicable,f,v1,"The selective quotation concerned private Shell benefit plan documents, not legal authority."
-2994262,2994262,28074,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The ""misquotation"" refers to a firefighter's comment to a journalist, not legal authority; no finding of misrepresented authority."
-3037514,3037514,74223,quote_out_of_context,unsure,unsure,judge,,true,binding_law,judge,f,v1,"Dissent asserts the majority's Youngberg quote was mined out of context from a case involving a different confined population, so it does not support the majority's proposition."
-3079561,3079561,4688,authority_not_exist,,yes,defendant_side,t,true,binding_law,pro_se,f,v1,
-3135298,3135298,15917,misstated_auth,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1,"The court states Lowe misstates the holding of Franz, which never used an abuse of discretion standard, and explains the actual holding."
-3297381,3298606,4218,authority_not_exist,,unsure,plaintiff_side,f,false,none,not_applicable,f,v1,Court merely observes that a cited case's opinion is silent on domestic versus foreign corporation; no finding of misquotation or mischaracterization.
-3402381,3407881,4671,authority_not_exist,no,no,defendant_side,,false,none,not_applicable,f,v1,"The court discusses ambiguity in quoted witness testimony (record evidence), not any misrepresentation of legal authority."
-3433125,3435401,3130,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v2,Court rejects counsel's argument that prior cases were distinguishable; it found the tax deeds were in evidence and the statute was considered. No misrepresentation found.
-3663444,3917051,4759,fake_authority,no,no,judge,,false,none,not_applicable,f,v1,"The phrase describes the trial judge's hypothetical illustrations in the jury charge, not any misquoted or nonexistent legal authority."
-3924556,4158918,21114,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The phrase ""misquoting a rate"" refers to a carrier quoting a wrong freight rate, not a misquotation of legal authority."
-3978192,4206335,3261,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1,The phrase concerns how the court characterizes paragraphs in a bill of exception (record); no misquoted or nonexistent legal authority is found.
-4013591,4236330,30712,quote_out_of_context,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,"Court finds ViaView's reliance on State Farm misplaced because the quoted language, read out of context, misrepresents the holding, which is distinguishable."
-4035322,4258061,836,fake_authority,no,no,judge,,false,none,not_applicable,f,v1,The phrase is a literary allusion to Dickens's fictional Jarndyce v. Jarndyce used as an analogy; no misrepresentation of legal authority is found.
-4041625,4264364,37464,selectively_quoted,no,no,plaintiff_side,,false,none,not_applicable,f,v1,"Excerpt is a party's brief accusing opponent of selectively quoting the court's own partial summary judgment, not a court finding about legal authority."
-4050890,4273629,53853,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The phrase describes allegedly fabricated quotations of an interviewee in the Masson defamation case, not misrepresented legal authority; the court makes no such finding."
-4070240,4292979,19006,mischaracterized_auth,unsure,unsure,government_civil,,false,none,not_applicable,f,v1,The excerpt is a party's brief accusing the opposing party of mischaracterizing an opinion; no court makes this finding.
-4152053,4374800,4219,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,pro_se,f,v1,
-4155170,4377917,19610,misquoted,,unsure,other_or_unclear,f,false,private_document,not_applicable,f,v1,"The court found a written consent footnote misquoted corporate bylaws, a private document, not legal authority."
-4177153,4399900,19690,misrepresented_auth,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v2,"Court states respondents either misrepresented Smith's holding or parsed words misleadingly, since Smith affirmed only under section 2030 and did not reach section 271."
-4195595,4418342,10613,misquoted,no,no,plaintiff_side,,false,record_or_testimony,not_applicable,f,v1,"The misquotation concerns a physician's medical report in the record, not legal authority."
-4202516,4425263,6817,fake_authority,yes,yes,prosecution,,true,binding_law,prosecution,f,v2,"Court notes the Commonwealth cited a nonexistent statute citation, though the quoted content matched real law at 61 Pa.C.S. § 6153; it also notes appellant's wrong citation."
-4247544,4470291,30955,misrepresented_auth,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The phrase recites a party's factual allegation that a seller misrepresented his authority to convey property, not a court finding that legal authority was misrepresented."
-4317497,4540244,8834,authority_not_exist,no,no,plaintiff_side,,false,none,not_applicable,f,v1,"Court finds cited general civil service statutes inapplicable to the city's governing law; no misquotation, mischaracterization, or nonexistent authority is found."
-4357803,4580550,20874,misquoted,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1,"Court states EFF's reliance on Brumsickle is misplaced because the case did not so hold, and that EFF misquoted Brumsickle, 624 F.3d at 998."
-4398349,4621096,24058,mischaracterized_auth,,yes,defendant_side,t,true,binding_law,defendant_side,f,v1,The court states Hayes mischaracterizes the Mondelez holding and explains what the case actually held.
-4409489,4632236,32954,fake_authority,unsure,unsure,judge,,false,none,not_applicable,f,v1,Dissent criticizes majority's hypothetical and framing of facts as imaginary; it does not find any misquoted or nonexistent legal authority.
-4416742,4639489,46419,mischaracterized_auth,unsure,unsure,judge,,false,none,not_applicable,f,v1,"Majority says the dissent mischaracterizes the majority's own rationale in this case, not an external case, statute, or other legal authority."
-4450714,4673461,23186,misrepresented_auth,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The matched phrase is a Restatement quote about an agent misrepresenting its own authority in an estoppel discussion, not a finding of misrepresented legal authority."
-4511903,4731556,96626,mischaracterized_auth,no,no,other_or_unclear,,false,record_or_testimony,not_applicable,f,v1,"An expert witness's claim that another expert mischaracterized his opinion concerns testimony, not legal authority, and the court merely recounts it."
-4543676,4763329,65418,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,"Court merely distinguishes plaintiffs' federal authorities as factually inapposite; no finding of misquotation, mischaracterization, or nonexistent authority."
-4564102,4783755,22827,mischaracterized_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v2,"Court states plaintiff's argument mischaracterizes the Tax Court judge's decision, which did a full nexus analysis rather than finding automatic nexus."
-4572716,4792369,97940,selectively_quoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v2,"Court finds Flagship selectively quoted Palsson, ignoring preceding language on consumer protection, and misread it as supporting a proposition no Cartwright Act case supports."
-4584428,4804081,20142,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,other_or_unclear,f,v1,"The court states Vallee's argument ""misstates applicable precedent"" and explains that § 6086(a)(1) does not prohibit all discharges, agreeing the authority was mischaracterized."
-4684039,4880260,24540,mischaracterized_auth,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1,The court merely recounts defendants' argument that plaintiffs mischaracterize Delgozzo in summarizing the parties' positions; it makes no finding itself.
-4909861,5092476,48851,mischaracterized_auth,unsure,unsure,judge,,true,binding_law,judge,f,v1,"The dissent itself asserts the majority mischaracterized the holding of Jason Roberts v. Administrator, a real Connecticut appellate decision."
-4934086,5115411,2147,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1,The phrase is ordinary procedural language about citing a claimant in a trustee suit; no misrepresentation of legal authority is found.
-5057931,5232944,11123,misquoted,unsure,unsure,judge,,false,none,not_applicable,f,v1,The phrase appears only in a quoted point from a motion for new trial about a jury instruction; the court makes no finding of misquoted authority.
-5133991,5305440,18753,mischaracterized_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,"The mischaracterization concerns the bankruptcy court's own prior decision in the same case (a court order/record), not legal authority; Ritzen argument was merely called overcomplicated."
-5149710,5320737,5636,quote_out_of_context,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1,"Court states appellant quotes the escheat statute out of context and explains his argument overlooks the statute's actual operation, agreeing with the mischaracterization."
-5177401,5344654,11810,misquoted,yes,yes,other_or_unclear,,true,binding_law,other_or_unclear,f,v1,"Concurring judge states the final jury instruction misquotes the homicide-by-assault statute, though the source (counsel or court) is unclear."
-5444792,5601322,6074,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,The court merely distinguishes a prior case on its facts; it does not find any misquotation or mischaracterization of authority.
-5665877,5810437,15921,fake_authority,,no,other_or_unclear,f,false,none,not_applicable,f,v1,"The phrase ""nonexistent statutory authority"" is quoted from Strumpfer's statutory interpretation of ""may"" and is unrelated to any finding of misrepresented authority."
-5694615,5838759,7000,authority_not_exist,,unsure,plaintiff_side,f,false,none,not_applicable,f,v1,"Court merely distinguishes plaintiff's cited cases as factually dissimilar; no finding of misquotation, mischaracterization, or nonexistent authority."
-6124512,6257042,2927,authority_not_exist,,unsure,judge,f,false,none,not_applicable,f,v1,The phrase only notes that the complaint's allegations in a cited case are not reported; no misquotation or nonexistent authority is found.
-6150666,6282603,4797,authority_not_exist,,no,other_or_unclear,f,false,none,not_applicable,f,v1,The court is relying on precedent (Seymour v. Hewton) as good law; no finding of misrepresented authority by anyone.
-6280194,6409546,2353,misquoted,no,no,judge,,false,record_or_testimony,not_applicable,f,v1,"The possible misquotation concerns testimony in the record, not legal authority, and the court finds no reversible error."
-6296422,6424931,5340,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"""Non-existent case"" refers to the lack of a justiciable controversy for declaratory relief, not to any misquoted or fabricated legal authority."
-6332389,6460278,65946,misquoted,unsure,unsure,judge,,true,secondary_source,judge,f,v1,The court notes in a parenthetical that the Eastland court in Chandler misquoted the Texas Jurisprudence treatise (24 Tex. Jur. 382).
-6346830,6474719,5678,mischaracterized_auth,yes,yes,pro_se,,true,binding_law,pro_se,f,v1,
-6385081,6511540,11063,authority_not_exist,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1,Court merely distinguishes defendant's cited cases on their facts and policy language; no finding of misquotation or mischaracterization.
-6441892,6568140,8383,fake_authority,no,no,defendant_side,,false,none,not_applicable,f,v1,"The phrase ""nonexistent in this case"" refers to absent commercial elements in the facts; the court finds no misrepresentation of legal authority."
-6456558,6582349,10977,authority_not_exist,unsure,unsure,other_or_unclear,,false,none,not_applicable,f,v1,"The court is only noting textual differences between two versions of a statute in a footnote, not finding any misquotation or mischaracterization by a party."
-6548568,6670531,5546,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"""Misquoting"" refers to a railway agent misquoting a freight rate to a shipper, not any misrepresentation of legal authority."
-6601767,6720779,2517,authority_not_exist,unsure,unsure,judge,,false,none,not_applicable,f,v1,"Court merely says a cited charter subdivision has no application to the case; no misquotation, mischaracterization, or nonexistent authority is found."
-6613034,6731399,3425,authority_not_exist,no,no,plaintiff_side,,false,none,not_applicable,f,v1,Court simply found importers' cited decisions not in conflict with its construction of the tariff paragraph; no misrepresentation of authority found.
-6651304,6768498,19511,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1,The matched footnotes concern undisputed facts and warranty terms in the record; no finding of misrepresented legal authority.
-6763803,6871576,768,quote_out_of_context,yes,yes,government_civil,,true,binding_law,government_civil,f,v2,"Court expressly agrees the Tax Commissioner quoted out of context and ignored a critical part of the statutory definition of ""price,"" though the finding is mild and somewhat ambiguous."
-6826834,6930442,54570,misrepresented_auth,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The phrase concerns a government agent's misrepresentation of his own contracting authority, a factual matter, not any misquoting or mischaracterization of legal authority by a party."
-6827297,6930897,28804,quote_out_of_context,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,"Court finds plaintiff quoted Weiss out of context and misread it as per se rule, and that Weiss is not squarely on point."
-6905070,7005294,5284,misquoted,no,no,other_or_unclear,,false,record_or_testimony,not_applicable,f,v1,"The court speaks generally of oral admissions possibly being misquoted in testimony, not any misrepresentation of legal authority."
-6933976,7031792,104888,misquoted,yes,yes,judge,,true,binding_law,judge,f,v1,"The judge states that the court in Abdul-Akbar misquoted Good, changing ""lawful"" to ""unlawful"" in the qualified immunity test, and notes later cases repeated the error."
-7005665,7099962,12131,misquoted,no,no,plaintiff_side,,false,private_document,not_applicable,f,v1,"The court found appellant misquoted the expiration term of a private contract, not legal authority."
-7059262,7150598,3740,misquoted,no,no,criminal_defense,,false,record_or_testimony,not_applicable,f,v1,"The misquoted item is the indictment, a charging document in the record, not legal authority such as a case, statute, or rule."
-7087757,7177363,2702,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The ""misquoted"" phrase refers to a physician's assistant misquoting the claimant (record/testimony), not legal authority, and the court did not reach the argument."
-7198913,7281756,2812,authority_not_exist,unsure,unsure,defendant_side,,true,binding_law,defendant_side,f,v2,"Court finds the statute cited by defense counsel does not support his contention, since its last paragraph permits legal proceedings on Saturday half holidays."
-7228667,7310763,79413,misquoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,"Court states the Church misquotes Opulent Life as holding attorney's fees request alone keeps a controversy alive, and explains the opinion actually says otherwise."
-7237270,7319360,39224,quote_out_of_context,yes,yes,plaintiff_side,,true,agency_guidance,plaintiff_side,f,v1,"Court states plaintiffs took a Federal Register notice quote out of context, mischaracterizing it as an admission by DOL that new notice and comment was required."
-7241112,7323201,19325,quote_out_of_context,unsure,unsure,government_civil,,true,binding_law,government_civil,f,v2,"Court recounts the Ninth Circuit's finding that the State Department's reliance on Chong was misguided and a quotation was taken out of context, without disputing it."
-7246981,7329065,93207,misquoted,no,no,plaintiff_side,,false,none,not_applicable,f,v1,"The matched phrase is a quotation of Fink v. Time Warner Cable used as a general principle; the court finds the non-disclosure claim refuted by a website, not any misrepresented legal authority."
-7371637,7450967,5266,omitted_from_quotation,unsure,unsure,judge,,false,none,not_applicable,f,v1,The matched phrase is just an omitted paragraph of the circuit court's statement; no misrepresentation of legal authority is found.
-7446185,7522185,3487,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1,The matched phrase concerns the purchaser's reasons for refusing to close; the court makes no finding that any legal authority was misrepresented.
-7803167,7859301,76220,misrepresented_auth,unsure,unsure,judge,,false,none,not_applicable,f,v1,The matched phrase is quoted from appellants' complaint allegations; the court merely recites them and makes no finding of misrepresented authority.
-7846021,7897992,90125,mischaracterized_auth,yes,yes,judge,,true,binding_law,judge,f,v1,The majority states the dissent mischaracterizes Purkett's holding and relies on the Purkett dissent's characterization rather than the majority's language.
-7853733,7905137,12336,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1,Matched phrase is from a prosecutor's closing argument about police allegedly fabricating a case through testimony; no misrepresentation of legal authority is involved.
-7864416,7915285,22597,mischaracterized_auth,,unsure,plaintiff_side,t,false,none,not_applicable,f,v1,"The mischaracterization concerns the trial court's decision in the same case, not legal authority."
-7867464,7918244,4839,misquoted,yes,yes,judge,,true,binding_law,judge,f,v1,"The separate opinion states that the majority misquoted, or only partly quoted, section 16 of the statute, and that read in full its sense differs from what the majority opinion set forth."
-7894816,7944084,5225,authority_not_exist,no,no,defendant_side,,false,none,not_applicable,f,v1,"The phrase concerns an oral agreement and excluded testimony, not any misrepresentation of legal authority."
-7961812,8007051,36604,authority_not_exist,yes,yes,judge,,true,binding_law,judge,t,v2,"Court agrees the MTT-adopted proposed order quoted language that does not exist in Feiring, treating it as clerical error since it was an accurate paraphrase."
-7962721,8007934,14283,authority_not_exist,,unsure,defendant_side,f,false,none,not_applicable,f,v1,Court merely analyzes and distinguishes precedent; no finding that anyone misquoted or mischaracterized authority.
-8059283,8098738,11160,authority_not_exist,no,no,plaintiff_side,,false,none,not_applicable,f,v1,"Court simply distinguishes a precedent relied on by plaintiff; no finding of misquotation, mischaracterization, or fake authority."
-8064716,8104142,5704,misquoted,unsure,unsure,criminal_defense,,false,record_or_testimony,not_applicable,f,v1,"The court found the trial judge's charge was misquoted in the assignment of error; that is the record, not legal authority."
-8186591,8223043,22351,authority_not_exist,unsure,unsure,judge,,false,none,not_applicable,f,v1,"The court merely says another court's cited cases are not in point or relevant, which is a disagreement over applicability rather than a finding of misquotation or mischaracterization."
-8312459,8344023,75450,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1,The phrase appears in the court's description of a Fourth Circuit holding; no finding of misquoted or fabricated authority.
-8484144,8511729,20694,misstated_auth,unsure,unsure,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,"Court states the Hudocks' argument misstates the trial court's authority under Section 1 of the Act of 1929, rejecting their reading of the statute."
-8487104,8514663,40340,mischaracterized_auth,,yes,plaintiff_side,t,true,binding_law,plaintiff_side,f,v1,Court states in a footnote that Plaintiff's motion mischaracterizes the holding in Swift & Staley v. United States and explains the actual holding.
-8495267,8522790,2024,quote_out_of_context,yes,yes,plaintiff_side,,unsure,binding_law,other_or_unclear,f,v1,Excerpt only recites the court's notice of concerns about mischaracterized Schwab and Hoseman; no final finding appears in the excerpt.
-8498650,8526167,11570,mischaracterized_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,"The mischaracterization found concerns the court's own Discovery Order in the same case, not external legal authority."
-8664088,8681050,5207,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1,Court merely says the motive-evidence question is settled in Virginia; no finding of misquoted or nonexistent authority.
-8692608,8709423,57788,misquoted,yes,yes,judge,,true,binding_law,judge,f,v2,"Footnote recounts, without disagreement, that Tenth Circuit opinions misquoted Medina (""from other circuits"" vs. ""from other courts""), a scrivener's error propagated through cases."
-8700141,8716948,18466,authority_not_exist,unsure,unsure,defendant_side,,true,binding_law,defendant_side,f,v1,"Court states the legal authority Placid cited does not appear to support its proposition that accession is an element of trespass recovery, a mild mischaracterization finding."
-8700252,8717059,60396,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The matched phrase concerns a factual factor (Summit's name missing from PTO lineup), not any misrepresentation of legal authority."
-8705783,8722587,6950,misstated_auth,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1,The court merely recounts the plaintiff's accusation that defendants misstated case holdings; it makes no finding agreeing with it in this excerpt.
-8721395,8738163,21619,misstated_auth,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1,"Court states defendants' argument misstates the holding of Indussa, which concerned only foreign forum clauses, not choice-of-law provisions."
-8744577,8761207,14239,omitted_from_quotation,no,no,government_civil,,true,binding_law,government_civil,f,v1,"Court observes the Secretary's quotation from Larmay v. Hobby omitted a clause, altering its sense, then distinguishes the case on that basis."
-8773340,8789411,8375,misquoted,,no,other_or_unclear,f,false,record_or_testimony,not_applicable,f,v1,"The misquotation described was a hearing officer misquoting a registrant's statements in Purvis, a record fact, not legal authority."
-8876639,8890435,2268,mischaracterized_auth,no,no,prosecution,,false,none,not_applicable,f,v1,"The phrase is a hypothetical about the government mischaracterizing a defendant's factual cooperation, not legal authority; the court rejects the claim."
-8910875,8921963,1259,misquoted,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1,"The misquotation was a newspaper's inaccurate report of a court notice, the factual basis of a libel claim, not misrepresentation of legal authority in litigation."
-8912917,8923716,13404,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The phrase ""nonexistent in this case"" describes a lack of factual evidence of relative import substitution, not misrepresented legal authority."
-8941309,8950543,17947,mischaracterized_auth,unsure,unsure,government_civil,,false,none,not_applicable,f,v1,"Court says officers mischaracterize the district court's holding in this same case, which is the lower court's ruling, not external legal authority."
-9226134,9231323,64093,fake_authority,unsure,unsure,judge,,false,none,not_applicable,f,v1,"Dissent rhetorically disputes the view that Apodaca was not a precedent; it is a disagreement about precedential status, not a finding of misquoted or nonexistent authority."
-9321747,9326437,4605,misquoted,,no,other_or_unclear,f,false,none,not_applicable,f,v1,"The ""misquote"" phrase concerns a trial transcript (record), and the court found the reporter did not misquote plaintiff; no legal authority was misrepresented."
-9392619,9397143,10990,misquoted,,unsure,judge,t,true,binding_law,judge,f,v2,The Supreme Court notes in its own voice that the Commonwealth Court's causal-connection standard misquoted Golaschevsky; the cut-off footnote leaves some uncertainty.
-9412572,9417096,20201,selectively_quoted,yes,yes,criminal_defense,,true,binding_law,criminal_defense,f,v1,"Court finds defendant selectively and incompletely quoted McCoy, omitting statements contradicting his characterization of its holding."
-9429356,111017,6793,quote_out_of_context,yes,yes,judge,,true,binding_law,judge,f,v1,"The dissent states the majority quotes a Garrison footnote out of context and egregiously misreads Garrison v. Patterson, a real precedent."
-9442472,225173,28832,quote_out_of_context,yes,yes,criminal_defense,,true,binding_law,criminal_defense,f,v1,"Court states appellants quoted Holmes statements and Cooke, Michael, and Oliver opinions out of context, explaining those cases involved different circumstances than in-court contempt."
-9444659,236992,13707,authority_not_exist,no,no,judge,,false,none,not_applicable,f,v1,The phrase is a judge's own quotation of Justice Jackson quoting Baron Bramwell to explain a changed view; no misrepresentation of authority is found.
-9453495,279622,2709,fake_authority,no,no,plaintiff_side,,false,none,not_applicable,f,v1,"The phrase ""nonexistent decision of the board"" refers to a jurisdictional point (no board decision on the issue), not any misrepresentation of legal authority."
-9460667,319775,61152,quote_out_of_context,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The phrase is a hypothetical about quoting a defendant's statement out of context, not legal authority, and the court says that is not the situation here."
-9466247,371378,37510,quote_out_of_context,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"Phrase refers to counsel quoting witness notes (evidence) out of context at trial, not misrepresentation of legal authority."
-9475739,481687,43884,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"""Fabricated the case"" refers to defense accusations about government evidence in closing argument, not misrepresented legal authority."
-9488992,714855,1047,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,The court concedes Joyner's reading of the Nebraska cases is apparently correct and notes tension among them; it finds no misrepresentation of authority.
-9498634,793046,13125,selectively_quoted,unsure,unsure,judge,,false,record_or_testimony,not_applicable,f,v1,"Dissent accuses majority of selectively quoting advice given to the taxpayer in AEP, which is record evidence rather than legal authority."
-9499997,799976,67026,omitted_from_quotation,,no,judge,f,false,none,not_applicable,f,v1,"The passage notes omitted material from a quotation involving an internal prosecutor circular (record evidence), not a finding that legal authority was misrepresented."
-9501191,807041,16898,mischaracterized_auth,unsure,unsure,judge,,false,none,not_applicable,f,v2,"Dissent accuses majority of mischaracterizing the ALJ's decision in the same case, not a legal authority; not a court finding of misrepresented authority."
-9549261,1177780,5271,quote_out_of_context,unsure,unsure,judge,,true,binding_law,judge,f,v1,"Dissent states the majority quoted United States v. Previte out of context, since the language concerns verdict ambiguity, not inconsistency, making reliance inappropriate."
-9566379,1219864,10771,authority_not_exist,yes,yes,defendant_side,,true,binding_law,defendant_side,t,v2,"Dissenting judge states Dr. Abel relied on law that does not exist and manufactured confusion about OCGA § 9-11-34, which does not compel disclosure of privileged records."
-9650442,1542665,41158,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,The court states Appellants' description of Martin misstates its holding and explains that Martin concerned only apportionment instructions in concurrent causation.
-9654825,1575517,23616,misrepresented_auth,no,no,defendant_side,,false,none,not_applicable,f,v1,"The ""authority"" is Etan's factual right to be on property (easement/agreement), a fraud claim about business statements, not misrepresentation of legal authority like case law or statutes."
-9656606,1587246,107447,quote_out_of_context,yes,yes,criminal_defense,,true,binding_law,criminal_defense,f,v1,"Court states appellants' quotation from Matthews is out of context and that Lockhart does not so hold, finding mischaracterized case authority."
-9661814,1632202,6050,misstated_auth,yes,yes,judge,,true,binding_law,judge,f,v1,"Concurring judge states that the Dedman court, in dicta, misstated the holdings of Harbor and Miller regarding the ""open court"" requirement for guilty pleas."
-9677757,1752810,4240,misstated_auth,,unsure,judge,t,true,binding_law,judge,f,v1,"The dissenting justice states the majority misstates the holdings of cited cases (e.g., Hudson v. Gelman) and explains how; the cases exist but are mischaracterized."
-9693158,1897115,7238,authority_not_exist,unsure,unsure,judge,,false,none,not_applicable,f,v1,"Dissent merely distinguishes cases relied on by the majority, noting no extrapolation occurred in Jones; no finding of misquotation or mischaracterization."
-9732307,2180966,124975,quote_out_of_context,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1,"The misleadingly truncated quote was the trial court's jury charge (record material), not legal authority."
-9743471,2236431,3547,misstated_auth,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1,"Court states appellee Langdon's argument about TR. 60/TR. 59 motions misstates the holdings of the court's prior opinions, then explains the correct rule."
-9748539,2276228,273,authority_not_exist,unsure,unsure,judge,,false,none,not_applicable,f,v1,Dissent merely notes majority quotes the statute without resolving the date-of-notice question; no finding of misquotation or mischaracterization.
-9749724,2285141,48888,misquoted,yes,yes,judge,,true,binding_law,judge,f,v1,"The court's parenthetical states that the Fifth Circuit's Deerfield decision misquoted Hanrahan, a judicial misquotation of case authority."
-9760823,2372332,7683,quote_out_of_context,yes,yes,judge,,true,binding_law,judge,f,v1,"The dissent states the majority quotes Brundidge out of context and that the case does not stand for the proposition claimed, a mischaracterization of case law."
-9761946,2378123,4950,omitted_from_quotation,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"Ordinary alimony-modification discussion; no finding that any legal authority was misquoted, mischaracterized, or nonexistent."
-9778563,2464468,5877,quote_out_of_context,yes,yes,judge,,true,binding_law,judge,f,v1,"Dissenting judge states that Brown and the majority quote Article 666-13(d) out of context to support their conclusions, which is a court's own finding of misquoted statute."
-9790010,2605015,20163,fake_authority,no,no,judge,,false,none,not_applicable,f,v1,"The phrase ""nonexistent in this case"" quotes the PUC's finding that natural monopoly was absent; it has nothing to do with misrepresented legal authority."
-9813464,2968919,26632,quote_out_of_context,,yes,judge,t,true,binding_law,judge,f,v1,"Majority states the dissent quotes a Summers footnote out of context and misreads it as supporting warrantless detention, a mischaracterization of Supreme Court precedent."
-9838825,9425200,97151,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,"The court states plaintiffs misstate the holdings of other cases (Pinker, Peay) that did not suggest Fifth Amendment jurisdiction requirements are less stringent."
-9839955,9426330,11828,authority_not_exist,yes,yes,criminal_defense,,true,binding_law,criminal_defense,f,v2,"Court notes defendant's citation to nonexistent ""section 745(a)(b)(4)"" as an imprecise citation error, treated as a typo-like mis-citation of the real § 745(a)(4)."
-9877342,4409159,169095,misstated_auth,unsure,unsure,judge,,false,none,not_applicable,f,v1,"Court merely restates a question presented about the State Board ""misstating its own precedent""; it makes no finding of misrepresentation in this excerpt."
-9910556,9452731,442336,quote_out_of_context,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,"Court found plaintiffs cherry-picked and quoted phrases of 14 V.I.C. § 1089 out of context, ignoring its requirement that appropriation be by officers."
-9912491,9454666,73745,mischaracterized_auth,yes,yes,judge,,true,binding_law,judge,f,v2,"The majority states the dissent mischaracterizes the applicable law (e.g., standard of review precedent), and proceeds to correct it."
-9949099,9482486,40122,selectively_quoted,,no,plaintiff_side,f,false,record_or_testimony,not_applicable,f,v1,"The court notes selective quotation of a witness's deposition testimony, which is record evidence, not legal authority."
-9955157,9488544,7828,omitted_from_quotation,unsure,unsure,other_or_unclear,,false,none,not_applicable,f,v1,The phrase refers to an omitted URL in a termination letter quotation; no finding that legal authority was misquoted or mischaracterized.
-9959815,9493202,48606,misquoted,no,no,prosecution,,false,none,not_applicable,f,v1,"The alleged misquotation concerns Facebook messages (record evidence), not legal authority, and the court rejected the accusation."
-9976170,9509557,79046,misquoted,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v2,"Court describes the correct standard as ""severe or pervasive"" and treats defense counsel's slide attributing ""severe and pervasive"" to Aguilar as a misstatement of law, though it finds the error cured by admonition."
-10044040,9577427,2842,mischaracterized_auth,yes,yes,plaintiff_side,,true,agency_guidance,plaintiff_side,f,v1,Court states plaintiffs' characterization of the NLRB's decision is a mischaracterization; the Board determined only that the evidence failed to establish a violation.
-10116442,9649829,13926,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The phrase refers to fabricated evidence allegations in related Wester litigation, not misrepresented legal authority; the excerpt concerns a motion to strike an untimely witness statement."
-10121014,9654401,3973,authority_not_exist,,no,plaintiff_side,f,false,none,not_applicable,f,v1,"The phrase concerns a factual dispute over an expert report and the record, not misrepresented legal authority."
-10121325,9654712,15731,misrepresented_auth,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1,"Court expressly finds defendants misrepresented the holding in Lancaster, which merely summarized a party's argument rather than holding it."
-10123914,9657301,39416,quote_out_of_context,yes,yes,government_civil,,true,binding_law,defendant_side,f,v1,"Court found Defendants quoted Bostock ""out of context"" and that the principle does not support their argument, mischaracterizing the Supreme Court holding."
-10141540,9674927,4435,omitted_from_quotation,,no,other_or_unclear,f,false,none,not_applicable,f,v1,"The matched text is a footnote explaining the ""cleaned up"" parenthetical; no finding of misquoted or misrepresented authority appears."
-10148642,9682030,38052,misquoted,no,no,judge,,false,record_or_testimony,not_applicable,f,v1,"The ALJ misquoted a physician's medical opinion in the record, not legal authority."
-10149099,9682487,3253,mischaracterized_auth,,no,plaintiff_side,f,false,none,not_applicable,f,v1,"The matched phrase only recites the claimant's argument that the ALJ mischaracterized medical opinions, which are record evidence, not legal authority; no court finding of misrepresented authority."
-10179329,9712717,46372,misrepresented_auth,no,no,government_civil,,false,none,not_applicable,f,v1,"Social worker allegedly misrepresented her own authority to coerce a parent; this is an alleged factual misstatement, not a misquote or mischaracterization of legal authority in briefing."
-10183631,9717019,37245,mischaracterized_auth,no,no,plaintiff_side,,false,record_or_testimony,not_applicable,f,v1,"The mischaracterization concerns an expert's report (record evidence), not legal authority."
-10204886,9738274,4993,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"""Misquoted prices"" refers to product pricing allegations in a False Claims Act complaint summary, not misrepresentation of legal authority."
-10236695,9770083,28601,selectively_quoted,no,no,other_or_unclear,,false,record_or_testimony,not_applicable,f,v1,"The ALJ selectively quoted function reports (record evidence), not legal authority, and the court found no reversible error."
-10242201,9775589,23106,quote_out_of_context,no,no,defendant_side,,false,none,not_applicable,f,v1,"Court found DST took language from its arbitration submission out of context; that is a record document, not legal authority."
-10269732,9803120,5084,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1,The matched phrase is just a quoted list of case types allowing pseudonyms; the court makes no finding of misrepresented authority.
-10281839,9815227,3599,fake_authority,no,no,pro_se,,false,none,not_applicable,f,v1,
-10327159,9860548,55670,authority_not_exist,yes,yes,government_civil,,true,binding_law,plaintiff_side,f,v1,"Court states the Complaint erroneously cited nonexistent 15 U.S.C. § 18o-4(c)(1), an apparent typo for the real § 78o-4(c)(1)."
-10332753,9866143,30197,misquoted,unsure,unsure,plaintiff_side,,true,binding_law,government_civil,f,v2,"Court notes a citation error in Defendants' brief regarding Cooper, though it finds Plaintiffs wrongly claimed a misquote; minor citation error acknowledged."
-10336645,9870035,39893,misrepresented_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,"The court only recounts Defendants' accusation of misrepresenting Comes, declines sanctions, and makes no finding of misrepresentation itself."
-10349221,9882611,7955,selectively_quoted,unsure,unsure,defendant_side,,false,record_or_testimony,not_applicable,f,v1,"The selective quotation concerned the magistrate judge's report in the same case, not external legal authority."
-10365808,9899198,48832,misquoted,no,no,criminal_defense,,false,none,not_applicable,f,v1,"The misquotation concerns a prosecutor's press statement (record evidence), not legal authority."
-10373162,9906552,29197,mischaracterized_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,The court only recounts the parties' competing accusations that each mischaracterized Heck; it makes no finding of misrepresentation itself in this excerpt.
-10388563,9921954,7825,misstated_auth,,yes,pro_se,t,true,binding_law,pro_se,f,v1,
-10403193,9936584,122984,misquoted,no,no,judge,,false,record_or_testimony,not_applicable,f,v1,"The court notes the ALJ misquoted the claimant's hearing testimony, which is record evidence, not legal authority."
-10428089,9961480,12743,misrepresented_auth,yes,yes,pro_se,,true,binding_law,pro_se,f,v1,
-10432112,9965503,28896,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The phrase ""imaginary cases"" appears in a legal argument about facial challenges; no court finding of misquoted or fabricated authority."
-10437508,9970899,9152,misrepresented_auth,,unsure,other_or_unclear,f,false,record_or_testimony,not_applicable,f,v1,The court recounts plaintiff's accusations about citations to the record in fact statements and declines to resolve them; no finding of misrepresented legal authority.
-10451630,9985021,45474,misquoted,no,no,plaintiff_side,,false,record_or_testimony,not_applicable,f,v1,"The court found Rutila misquoted a declaration in the record (agency declarant's statement), not legal authority."
-10461620,9995012,59231,misstated_auth,,unsure,defendant_side,f,false,none,not_applicable,f,v1,"The judge says counsel ""misstates my authority"" in arguing the court may override a regulation as unfair, but this concerns the court's power, not a misquoted or mischaracterized cited authority."
-10490454,10023853,33043,selectively_quoted,yes,yes,government_civil,,true,binding_law,government_civil,f,v1,Court agreed with ALJ and Board that the City selectively quoted City of Decatur out of context and that the cases do not support its argument.
-10633542,10166946,10211,misquoted,,unsure,pro_se,f,false,none,not_applicable,f,v1,
-10637670,10171074,58649,misquoted,unsure,unsure,prosecution,,false,none,not_applicable,f,v1,The excerpt only recites the defendant's and the People's arguments about the prosecutor's closing argument; it contains no finding by the court that authority was misquoted.
-10659074,10192480,4397,misquoted,yes,yes,pro_se,,true,binding_law,pro_se,f,v1,
-10688691,10222101,19223,misrepresented_auth,no,no,plaintiff_side,,false,none,not_applicable,f,v1,"Court merely recounts Gymboree's accusation in a motion to dismiss; no court finding, and it concerns the lower court opinion and record."
-10694896,10228306,17893,misquoted,,no,defendant_side,f,false,record_or_testimony,not_applicable,f,v1,"Court rejected defendants' claim that the complaint mischaracterized documents; the documents are factual record materials, not legal authority."
-10711854,10245264,18500,misquoted,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1,"Court agreed defendant's motion materially misquoted Charvat, altering the cited regulation from § 64.1200(b) to (d)(4) to support its position."
-10719632,10253042,10067,authority_not_exist,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v2,"Court notes the complaint cited nonexistent Wis. Stat. § 943.20(B), treating it as a forgivable typo for § 943.20(1)(b)."
-10730704,10264114,21080,selectively_quoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1,"Court found plaintiff misstated or selectively quoted W. Va. Code § 48-27-1001(a), omitting the limiting ""observes"" language that restricts the mandatory arrest requirement."
-10733760,10267170,13287,authority_not_exist,,yes,pro_se,t,true,binding_law,pro_se,f,v1,
-10755926,10289338,20308,misrepresented_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,The phrase is only a quoted legal standard from Westech; the court declined to find the appeal frivolous and made no finding of misrepresented authority.
-10783593,10317005,49281,mischaracterized_auth,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1,"The court found a party mischaracterized the trial court's opinion in the same case, which is not legal authority such as a case, statute, or rule."
-10785687,10319099,3174,generative_ai,unsure,unsure,defendant_side,,true,binding_law,defendant_side,t,v1,"Court found defendants' counsel's summary judgment brief cited non-existent cases, possibly AI-generated, and warned of sanctions."
-10812689,10346101,12989,generative_ai,yes,yes,pro_se,,true,binding_law,pro_se,t,v1,
-10824344,10357756,9508,fake_authority,unsure,unsure,pro_se,,true,binding_law,pro_se,t,v1,
-10837690,10371102,15528,misquoted,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,"The court rejects Kumaran's claim that it misquoted 9 U.S.C. § 12, explaining she ignores the statute's service requirements; no misrepresentation was found."
-10838482,10371894,16815,authority_not_exist,unsure,unsure,other_or_unclear,,true,binding_law,other_or_unclear,t,v1,"Court itself finds Mr. Millan violated Rule 11 by submitting a brief containing fake citations, though the matched phrase describes another case's sanctions."
-10845070,10378482,11915,misrepresented_auth,unsure,unsure,defendant_side,,true,binding_law,defendant_side,f,v1,Court states in a footnote that Defendants misquoted a citation from Canada Life; defendants corrected it in a sur-reply and sanctions were denied.
-10851456,10384868,5478,fake_authority,unsure,unsure,pro_se,,false,none,not_applicable,f,v1,
-11053293,10586705,42681,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,"Court only finds cited cases don't support the party's proposition; no finding of misquotation, mischaracterization, or nonexistent authority."
-11059836,10593248,41029,fake_authority,yes,yes,pro_se,,true,binding_law,pro_se,t,v1,
-11061055,10594467,9786,misrepresented_auth,unsure,unsure,defendant_side,,true,binding_law,defendant_side,f,v1,"Court found respondent's counsel knowingly misrepresented this Court's own decision (Findings of Fact and Conclusions of Law) to the state court, calling it a blatant misrepresentation."
-11062720,10596132,12193,misquoted,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1,"The phrase is the plaintiff's own wire-fraud allegation, quoted by the court and found insufficiently particular; the court makes no finding that anyone misquoted case law."
-11067941,10601353,29627,misstated_auth,yes,yes,judge,,true,binding_law,judge,f,v1,"Majority states the dissent misstates the court's holding, characterizing it as probable cause for one crime automatically equating to another; this is a mischaracterization of a holding."
-11068867,10602279,7392,quote_out_of_context,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1,"Court states defendants ignored context of and quoted out of context its oral order in Heron Therapeutics, a different case, to support their request."
-11086508,10619920,47832,generative_ai,,yes,pro_se,t,true,binding_law,pro_se,t,v1,
-11088740,10622152,47937,fake_authority,no,no,defendant_side,,false,none,not_applicable,f,v1,"""Nonexistent authority"" refers to the Association lacking power under its bylaws to discipline, not to any misrepresented or fabricated legal citation."
-11101049,10634462,94,fake_authority,unsure,unsure,pro_se,,true,binding_law,pro_se,t,v1,
-11111756,10645169,6256,omitted_from_quotation,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"Matched text is a footnote explaining the ""cleaned up"" citation convention; the court finds no misquoted or mischaracterized authority."
-11112848,10646261,16357,misstated_auth,,yes,plaintiff_side,t,true,binding_law,plaintiff_side,f,v1,"Court states Padua's reading of the Gebauer decision ""misstates the decision"" and overlooks ALJ discretion under the regulation."
-11115373,10648786,2802,generative_ai,unsure,unsure,pro_se,,true,binding_law,pro_se,t,v1,
-11116803,10650216,1634,generative_ai,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,t,v1,"Court found plaintiff's counsel filed a brief with AI-generated fictitious, non-existent case citations, violating Rule 11."
-11175980,10709393,5609,fake_authority,unsure,unsure,pro_se,,false,none,not_applicable,f,v1,
-11198096,10731511,45701,hallucinated,,yes,pro_se,t,true,binding_law,pro_se,f,v1,
-11198346,10731761,2536,hallucinated,unsure,unsure,other_or_unclear,,true,binding_law,other_or_unclear,t,v1,"Court states the cited case Reed v. ZipRecruiter does not exist and quotations could not be found in cited cases, discussing Rule 11 sanctions for AI hallucinations."
-11201958,10735373,5362,fake_authority,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,Court only notes the bank's allegation of fictitious authority and defers it to later show cause proceedings; no finding made yet.
-11202202,10735617,15392,fake_authority,yes,yes,pro_se,,true,binding_law,pro_se,t,v1,
-11208173,10741588,4790,fake_authority,,unsure,pro_se,t,true,binding_law,pro_se,t,v1,
-11211376,10744791,6221,fake_authority,unsure,unsure,pro_se,,true,binding_law,pro_se,t,v1,
-11214662,10748077,16213,fake_authority,,yes,pro_se,t,true,binding_law,pro_se,t,v1,
-11215690,10749105,21735,mischaracterized_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v2,"Court states HAS's argument mischaracterizes Judge Honeywell's prior opinion, which actually held the opposite (state ruling not dispositive)."
-11217056,10750471,8722,misquoted,unsure,unsure,judge,,false,none,not_applicable,f,v1,"The court rejected defendants' accusation that Corbett misquoted Rule 1018.1, stating the Corbett court did not misquote the rule."
-11222791,10756206,10133,mischaracterized_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1,"The mischaracterization concerns the court's own prior order in the same case, not external legal authority."
-11225047,10758462,34044,generative_ai,yes,yes,pro_se,,true,binding_law,pro_se,t,v1,
-11226688,10760103,5667,generative_ai,no,no,other_or_unclear,,false,none,not_applicable,f,v1,The excerpt is merely an attorney AI-use certification referencing Augustin; no finding of misquoted or nonexistent authority.
-11234655,10768070,11911,hallucinated,unsure,unsure,other_or_unclear,,true,binding_law,other_or_unclear,t,v1,Court found counsel filed five nonexistent (hallucinated) authorities without verifying them and violated Rule 11(b)(2).
-11261805,10795155,7747,fake_authority,yes,yes,pro_se,,true,binding_law,pro_se,t,v1,
-11265909,10799235,20153,quote_out_of_context,,yes,plaintiff_side,t,true,binding_law,plaintiff_side,f,v1,"Court states CCB quoted 12 U.S.C. § 1821(d)(11)(B)(i) out of context and edited it in a highly misleading fashion, limiting the language to depositor preference."
-11278345,10811593,31835,misquoted,yes,yes,pro_se,,true,binding_law,pro_se,t,v1,
-11289162,10822390,19549,misrepresented_auth,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1,Court notes defendants' reply brief misattributed quotations to the wrong Seventh Circuit cases and passed off a district court decision as controlling Seventh Circuit authority.
-11306879,10839535,4151,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,pro_se,t,v1,
-11311447,10845631,12519,misrepresented_auth,yes,yes,defendant_side,,true,binding_law,other_or_unclear,f,v1,Court expressly finds Memarzadeh misrepresents the holding of Stockton Citizens in two ways and explains the case says the opposite.
-11317303,10849923,38912,fake_authority,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,t,v1,"Court found its own review of Thomas v. Dillard showed the quoted language appears nowhere in the opinion, and cautioned counsel regarding fabricated quotations under Rule 11."
-11332235,10864790,1791,generative_ai,no,no,pro_se,,unsure,none,pro_se,f,v1,
-11334234,10866780,10673,hallucinated,unsure,unsure,other_or_unclear,,false,none,not_applicable,f,v1,
-11337639,10870182,4349,authority_not_exist,,unsure,defendant_side,f,false,none,not_applicable,f,v1,
-11341330,10873859,1764,generative_ai,no,no,pro_se,,false,none,not_applicable,f,v1,
-11347918,10880399,5340,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1,"The matched phrase is a claimant's allegation in a government claim form about a fabricated criminal case, not a court finding of misrepresented legal authority."
-11348307,10880787,35990,generative_ai,yes,yes,plaintiff_side,,true,binding_law,pro_se,t,v2,
-11348528,10881008,23663,generative_ai,yes,yes,plaintiff_side,,true,binding_law,pro_se,t,v1,
-11362873,10895345,12883,authority_not_exist,unsure,unsure,pro_se,,true,binding_law,pro_se,t,v2,
-11368898,10901370,17784,fake_authority,unsure,unsure,pro_se,,false,none,not_applicable,f,v1,
-11370805,10903277,2813,generative_ai,unsure,unsure,plaintiff_side,,true,binding_law,pro_se,t,v1,
-11373708,10906180,1376,authority_not_exist,no,no,government_civil,,false,none,not_applicable,f,v1,The phrase is respondents' concession that prior cases are not distinguishable; the court makes no finding of misrepresented legal authority.
-11388500,10920964,588,generative_ai,no,no,other_or_unclear,,false,none,not_applicable,f,v1,Court merely notes the motion was drafted with ChatGPT and cautions responsible AI use; no finding of misquoted or fabricated legal authority.
-11389516,10921980,3111,misquoted,unsure,unsure,pro_se,,false,none,not_applicable,f,v1,
-11391784,10924248,558,generative_ai,unsure,unsure,plaintiff_side,,true,binding_law,pro_se,t,v1,
-11397186,10929646,18256,misquoted,yes,yes,judge,,true,binding_law,judge,f,v1,Footnote states the Supreme Court of Guam in Quinata misquoted United States v. Lincoln and supplies the correct quotation.
-11399237,10931696,5680,authority_not_exist,yes,yes,pro_se,,true,binding_law,pro_se,t,v1,
-11401789,10934222,8002,misquoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,t,v1,"Court found plaintiffs' pleadings contained fourteen nonexistent cases and fourteen misquoted authorities, attorney admitted ChatGPT use, and sanctions were imposed."
-11418517,10950926,1197,generative_ai,unsure,unsure,pro_se,,true,binding_law,pro_se,t,v1,
-11420074,10952480,6590,generative_ai,no,no,other_or_unclear,,false,none,not_applicable,f,v1,Excerpt recites counterclaim facts about Turing and compares private contract terms; no finding of misrepresented legal authority.
-11421273,10953674,14017,misstated_auth,yes,yes,pro_se,,true,binding_law,pro_se,t,v1,
-11425336,10957731,16769,generative_ai,yes,yes,criminal_defense,,true,binding_law,criminal_defense,f,v2,"Court found the quotation attributed to People v. Petznick does not appear in that opinion or any known opinion; counsel said it was a paraphrase of Flannel, and the court admonished counsel."
-11430626,10963144,11461,fake_authority,yes,yes,other_or_unclear,,true,binding_law,pro_se,t,v1,
-11433782,10966171,38527,generative_ai,no,no,other_or_unclear,,false,none,not_applicable,f,v1,The phrase is a general remark about AI evidence and authentication; no finding that any legal authority was misrepresented.
-11439862,10972238,6902,hallucinated,,yes,other_or_unclear,t,true,binding_law,other_or_unclear,t,v1,"Court sanctions attorney Policchio $10,000 for five briefs containing nonexistent or inaccurate case citations, finding he failed to conduct reasonable inquiry."
-11446910,10979250,3001,generative_ai,unsure,unsure,defendant_side,,unsure,none,other_or_unclear,f,v2,Excerpt only previews a discussion of AI risks and briefing inaccuracies; no actual finding of misrepresented authority appears in the excerpt itself.
+opinion_id,cluster_id,match_pos,pattern,sample_stratum,jev_verdict,jev_role,hand_truth,sonnet_verdict,authority_type,sonnet_who,fabricated_authority,settings_version
+649,649,27803,distorted_quote,yes,yes,judge,,true,binding_law,judge,f,v1
+34731,34731,6408,mischaracterized_auth,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1
+111364,111364,35593,mischaracterized_auth,,unsure,judge,t,true,binding_law,judge,f,v1
+112331,112331,152507,mischaracterized_auth,unsure,unsure,judge,,true,binding_law,judge,f,v1
+112633,112633,17778,fake_authority,no,no,judge,,false,none,not_applicable,f,v1
+131148,131148,26580,mischaracterized_auth,unsure,unsure,government_civil,,true,binding_law,defendant_side,f,v2
+146980,146980,22259,misquoted,,unsure,judge,t,true,binding_law,judge,f,v2
+163685,163685,37530,misquoted,yes,yes,plaintiff_side,,true,binding_law,other_or_unclear,t,v1
+195651,195651,22060,fake_authority,no,no,plaintiff_side,,false,none,not_applicable,f,v1
+195880,195880,1777,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+216097,216097,195690,fake_authority,unsure,unsure,judge,,false,none,not_applicable,f,v1
+272619,272619,23299,quote_out_of_context,unsure,unsure,judge,,false,record_or_testimony,not_applicable,f,v1
+277269,277269,2434,misquoted,no,no,prosecution,,false,record_or_testimony,not_applicable,f,v1
+279622,279622,3253,fake_authority,no,no,plaintiff_side,,false,none,not_applicable,f,v1
+286168,286168,11326,authority_not_exist,,no,judge,f,false,none,not_applicable,f,v1
+374329,374329,6425,distorted_quote,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1
+389201,389201,37114,misstated_auth,yes,yes,government_civil,,true,binding_law,government_civil,f,v1
+409449,409449,58264,quote_out_of_context,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1
+412736,412736,447,misquoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v2
+435831,435831,28201,quote_out_of_context,no,no,criminal_defense,,false,none,not_applicable,f,v1
+469051,469051,29509,quote_out_of_context,unsure,unsure,plaintiff_side,,true,agency_guidance,plaintiff_side,f,v2
+478404,478404,28857,misstated_auth,,yes,defendant_side,t,true,binding_law,defendant_side,f,v1
+537661,537661,23024,misquoted,no,no,judge,,false,record_or_testimony,not_applicable,f,v1
+565290,565290,8903,mischaracterized_auth,,yes,plaintiff_side,t,true,binding_law,plaintiff_side,f,v1
+584230,584230,15519,authority_not_exist,unsure,unsure,plaintiff_side,,unsure,binding_law,plaintiff_side,f,v1
+591041,591041,2499,quote_out_of_context,yes,yes,judge,,false,none,not_applicable,f,v1
+657210,657210,52054,fake_authority,unsure,unsure,judge,,false,none,not_applicable,f,v1
+678894,678894,12138,quote_out_of_context,,yes,criminal_defense,t,true,binding_law,criminal_defense,f,v1
+679500,679500,71797,misquoted,no,no,judge,,false,none,not_applicable,f,v1
+696200,696200,3548,mischaracterized_auth,unsure,unsure,plaintiff_side,,false,record_or_testimony,not_applicable,f,v1
+763123,763123,11743,quote_out_of_context,yes,yes,other_or_unclear,,false,none,not_applicable,f,v2
+769399,769399,41461,mischaracterized_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+817790,817790,37482,selectively_quoted,yes,yes,defendant_side,,true,binding_law,government_civil,f,v1
+817999,817999,125965,mischaracterized_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+839980,839980,27011,selectively_quoted,unsure,unsure,judge,,true,secondary_source,judge,f,v2
+854972,854972,59040,misquoted,unsure,unsure,government_civil,,false,private_document,not_applicable,f,v1
+864006,864006,10089,misrepresented_auth,,yes,plaintiff_side,t,true,binding_law,defendant_side,f,v1
+868012,868012,13848,omitted_from_quotation,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+874850,874850,31396,mischaracterized_auth,yes,yes,criminal_defense,,true,binding_law,plaintiff_side,f,v1
+889194,889194,26964,misrepresented_auth,yes,yes,judge,,true,binding_law,judge,f,v1
+1037723,1037723,12772,misquoted,no,no,plaintiff_side,,false,none,not_applicable,f,v1
+1053138,1053138,4626,misquoted,unsure,unsure,prosecution,,false,none,not_applicable,f,v1
+1124518,1124518,66142,mischaracterized_auth,yes,yes,judge,,true,binding_law,judge,f,v1
+1160658,1160658,9819,fake_authority,no,no,criminal_defense,,false,none,not_applicable,f,v1
+1190972,1190972,4750,misquoted,no,no,defendant_side,,false,none,not_applicable,f,v1
+1219473,1219473,74765,mischaracterized_auth,unsure,unsure,judge,,true,binding_law,judge,f,v1
+1237839,1237839,19953,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+1276786,1276786,65674,quote_out_of_context,yes,yes,judge,,unsure,binding_law,judge,f,v1
+1311326,1311326,3019,misstated_auth,yes,yes,judge,,true,binding_law,judge,f,v1
+1341451,1341451,6450,fake_authority,no,no,judge,,false,none,not_applicable,f,v1
+1368730,1368730,9805,misstated_auth,,yes,judge,t,true,binding_law,judge,f,v1
+1379559,1379559,20267,authority_not_exist,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1
+1404094,1404094,10696,mischaracterized_auth,unsure,unsure,judge,,true,binding_law,judge,f,v1
+1407698,1407698,34047,authority_not_exist,unsure,unsure,prosecution,,true,binding_law,judge,f,v2
+1424362,1424362,95411,distorted_quote,unsure,unsure,judge,,false,record_or_testimony,not_applicable,f,v1
+1494721,1494721,29096,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+1514957,1514957,8330,misquoted,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+1535418,1535418,43692,authority_not_exist,no,no,plaintiff_side,,false,record_or_testimony,not_applicable,f,v1
+1539377,1539377,11592,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+1576337,1576337,55189,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+1637636,1637636,33821,misquoted,unsure,unsure,judge,,false,none,not_applicable,f,v1
+1668848,1668848,4155,selectively_quoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+1687414,1687414,518,misstated_auth,yes,yes,judge,,true,binding_law,judge,f,v1
+1753521,1753521,5369,mischaracterized_auth,unsure,unsure,criminal_defense,,false,none,not_applicable,f,v1
+1816153,1816153,3308,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+1858455,1858455,4645,misquoted,no,no,prosecution,,false,record_or_testimony,not_applicable,f,v1
+1879020,1879020,38068,misquoted,,yes,judge,t,true,binding_law,judge,f,v1
+1925364,1925364,41415,mischaracterized_auth,yes,yes,government_civil,,true,binding_law,government_civil,f,v1
+1944959,1944959,10506,distorted_quote,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+1969841,1969841,116796,misquoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+2008788,2008788,94116,misquoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+2029701,2029701,13937,misrepresented_auth,no,no,judge,,false,none,not_applicable,f,v1
+2065408,2065408,20486,authority_not_exist,,no,other_or_unclear,f,false,none,not_applicable,f,v1
+2123366,2123366,18366,quote_out_of_context,yes,yes,plaintiff_side,,true,binding_law,defendant_side,f,v1
+2149467,2149467,7318,misrepresented_auth,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+2185897,2185897,99445,selectively_quoted,unsure,unsure,government_civil,,true,agency_guidance,government_civil,f,v1
+2195781,2195781,17684,misquoted,,no,defendant_side,f,false,record_or_testimony,not_applicable,f,v1
+2225897,2225897,28023,mischaracterized_auth,,yes,defendant_side,t,true,binding_law,other_or_unclear,f,v1
+2238795,2238795,7290,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+2241815,2241815,9008,authority_not_exist,no,no,plaintiff_side,,false,none,not_applicable,f,v1
+2248798,2248798,35450,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+2388915,2388915,24362,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+2420467,2420467,4930,misquoted,unsure,unsure,prosecution,,false,none,not_applicable,f,v1
+2422221,2422221,10674,misquoted,no,no,defendant_side,,false,record_or_testimony,not_applicable,f,v1
+2422962,2422962,157138,authority_not_exist,yes,yes,criminal_defense,,true,binding_law,criminal_defense,f,v1
+2433503,2433503,66666,quote_out_of_context,,yes,defendant_side,t,true,binding_law,defendant_side,f,v1
+2433941,2433941,33949,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+2452405,2452405,28926,quote_out_of_context,unsure,unsure,judge,,true,binding_law,judge,f,v2
+2466067,2466067,6352,misquoted,no,no,prosecution,,false,none,not_applicable,f,v1
+2491041,2491041,12798,fake_authority,,no,prosecution,f,false,none,not_applicable,f,v1
+2501175,2501175,8058,misquoted,unsure,unsure,other_or_unclear,,false,none,not_applicable,f,v1
+2574877,2574877,32783,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+2580437,2580437,18908,misquoted,no,no,plaintiff_side,,false,record_or_testimony,not_applicable,f,v1
+2598933,2598933,49571,mischaracterized_auth,yes,yes,judge,,true,binding_law,judge,f,v1
+2616663,2616663,19593,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+2651289,2651289,46283,selectively_quoted,,no,defendant_side,f,false,record_or_testimony,not_applicable,f,v1
+2747481,2747481,11324,authority_not_exist,no,no,prosecution,,false,none,not_applicable,f,v1
+2774802,2774802,79131,misquoted,unsure,unsure,government_civil,,false,none,not_applicable,f,v1
+2783477,2783477,31108,misstated_auth,unsure,unsure,defendant_side,,true,binding_law,defendant_side,f,v1
+2820706,2820706,20148,mischaracterized_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+2860631,2860631,3972,misquoted,no,no,prosecution,,false,record_or_testimony,not_applicable,f,v1
+2878564,2878564,17123,misquoted,yes,yes,judge,,true,binding_law,judge,f,v1
+2975626,2975626,33363,misstated_auth,yes,yes,judge,,true,binding_law,judge,f,v1
+2975993,2975993,12163,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+2990495,2990495,19439,selectively_quoted,no,no,defendant_side,,false,private_document,not_applicable,f,v1
+2994262,2994262,28074,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+3037514,3037514,74223,quote_out_of_context,unsure,unsure,judge,,true,binding_law,judge,f,v1
+3079561,3079561,4688,authority_not_exist,,yes,defendant_side,t,true,binding_law,pro_se,f,v1
+3135298,3135298,15917,misstated_auth,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1
+3297381,3298606,4218,authority_not_exist,,unsure,plaintiff_side,f,false,none,not_applicable,f,v1
+3402381,3407881,4671,authority_not_exist,no,no,defendant_side,,false,none,not_applicable,f,v1
+3433125,3435401,3130,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v2
+3663444,3917051,4759,fake_authority,no,no,judge,,false,none,not_applicable,f,v1
+3924556,4158918,21114,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+3978192,4206335,3261,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+4013591,4236330,30712,quote_out_of_context,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+4035322,4258061,836,fake_authority,no,no,judge,,false,none,not_applicable,f,v1
+4041625,4264364,37464,selectively_quoted,no,no,plaintiff_side,,false,none,not_applicable,f,v1
+4050890,4273629,53853,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+4070240,4292979,19006,mischaracterized_auth,unsure,unsure,government_civil,,false,none,not_applicable,f,v1
+4152053,4374800,4219,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,pro_se,f,v1
+4155170,4377917,19610,misquoted,,unsure,other_or_unclear,f,false,private_document,not_applicable,f,v1
+4177153,4399900,19690,misrepresented_auth,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v2
+4195595,4418342,10613,misquoted,no,no,plaintiff_side,,false,record_or_testimony,not_applicable,f,v1
+4202516,4425263,6817,fake_authority,yes,yes,prosecution,,true,binding_law,prosecution,f,v2
+4247544,4470291,30955,misrepresented_auth,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+4317497,4540244,8834,authority_not_exist,no,no,plaintiff_side,,false,none,not_applicable,f,v1
+4357803,4580550,20874,misquoted,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1
+4398349,4621096,24058,mischaracterized_auth,,yes,defendant_side,t,true,binding_law,defendant_side,f,v1
+4409489,4632236,32954,fake_authority,unsure,unsure,judge,,false,none,not_applicable,f,v1
+4416742,4639489,46419,mischaracterized_auth,unsure,unsure,judge,,false,none,not_applicable,f,v1
+4450714,4673461,23186,misrepresented_auth,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+4511903,4731556,96626,mischaracterized_auth,no,no,other_or_unclear,,false,record_or_testimony,not_applicable,f,v1
+4543676,4763329,65418,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+4564102,4783755,22827,mischaracterized_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v2
+4572716,4792369,97940,selectively_quoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v2
+4584428,4804081,20142,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,other_or_unclear,f,v1
+4684039,4880260,24540,mischaracterized_auth,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1
+4909861,5092476,48851,mischaracterized_auth,unsure,unsure,judge,,true,binding_law,judge,f,v1
+4934086,5115411,2147,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+5057931,5232944,11123,misquoted,unsure,unsure,judge,,false,none,not_applicable,f,v1
+5133991,5305440,18753,mischaracterized_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+5149710,5320737,5636,quote_out_of_context,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1
+5177401,5344654,11810,misquoted,yes,yes,other_or_unclear,,true,binding_law,other_or_unclear,f,v1
+5444792,5601322,6074,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+5665877,5810437,15921,fake_authority,,no,other_or_unclear,f,false,none,not_applicable,f,v1
+5694615,5838759,7000,authority_not_exist,,unsure,plaintiff_side,f,false,none,not_applicable,f,v1
+6124512,6257042,2927,authority_not_exist,,unsure,judge,f,false,none,not_applicable,f,v1
+6150666,6282603,4797,authority_not_exist,,no,other_or_unclear,f,false,none,not_applicable,f,v1
+6280194,6409546,2353,misquoted,no,no,judge,,false,record_or_testimony,not_applicable,f,v1
+6296422,6424931,5340,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+6332389,6460278,65946,misquoted,unsure,unsure,judge,,true,secondary_source,judge,f,v1
+6346830,6474719,5678,mischaracterized_auth,yes,yes,pro_se,,true,binding_law,pro_se,f,v1
+6385081,6511540,11063,authority_not_exist,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1
+6441892,6568140,8383,fake_authority,no,no,defendant_side,,false,none,not_applicable,f,v1
+6456558,6582349,10977,authority_not_exist,unsure,unsure,other_or_unclear,,false,none,not_applicable,f,v1
+6548568,6670531,5546,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+6601767,6720779,2517,authority_not_exist,unsure,unsure,judge,,false,none,not_applicable,f,v1
+6613034,6731399,3425,authority_not_exist,no,no,plaintiff_side,,false,none,not_applicable,f,v1
+6651304,6768498,19511,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+6763803,6871576,768,quote_out_of_context,yes,yes,government_civil,,true,binding_law,government_civil,f,v2
+6826834,6930442,54570,misrepresented_auth,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+6827297,6930897,28804,quote_out_of_context,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+6905070,7005294,5284,misquoted,no,no,other_or_unclear,,false,record_or_testimony,not_applicable,f,v1
+6933976,7031792,104888,misquoted,yes,yes,judge,,true,binding_law,judge,f,v1
+7005665,7099962,12131,misquoted,no,no,plaintiff_side,,false,private_document,not_applicable,f,v1
+7059262,7150598,3740,misquoted,no,no,criminal_defense,,false,record_or_testimony,not_applicable,f,v1
+7087757,7177363,2702,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+7198913,7281756,2812,authority_not_exist,unsure,unsure,defendant_side,,true,binding_law,defendant_side,f,v2
+7228667,7310763,79413,misquoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+7237270,7319360,39224,quote_out_of_context,yes,yes,plaintiff_side,,true,agency_guidance,plaintiff_side,f,v1
+7241112,7323201,19325,quote_out_of_context,unsure,unsure,government_civil,,true,binding_law,government_civil,f,v2
+7246981,7329065,93207,misquoted,no,no,plaintiff_side,,false,none,not_applicable,f,v1
+7371637,7450967,5266,omitted_from_quotation,unsure,unsure,judge,,false,none,not_applicable,f,v1
+7446185,7522185,3487,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+7803167,7859301,76220,misrepresented_auth,unsure,unsure,judge,,false,none,not_applicable,f,v1
+7846021,7897992,90125,mischaracterized_auth,yes,yes,judge,,true,binding_law,judge,f,v1
+7853733,7905137,12336,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+7864416,7915285,22597,mischaracterized_auth,,unsure,plaintiff_side,t,false,none,not_applicable,f,v1
+7867464,7918244,4839,misquoted,yes,yes,judge,,true,binding_law,judge,f,v1
+7894816,7944084,5225,authority_not_exist,no,no,defendant_side,,false,none,not_applicable,f,v1
+7961812,8007051,36604,authority_not_exist,yes,yes,judge,,true,binding_law,judge,t,v2
+7962721,8007934,14283,authority_not_exist,,unsure,defendant_side,f,false,none,not_applicable,f,v1
+8059283,8098738,11160,authority_not_exist,no,no,plaintiff_side,,false,none,not_applicable,f,v1
+8064716,8104142,5704,misquoted,unsure,unsure,criminal_defense,,false,record_or_testimony,not_applicable,f,v1
+8186591,8223043,22351,authority_not_exist,unsure,unsure,judge,,false,none,not_applicable,f,v1
+8312459,8344023,75450,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+8484144,8511729,20694,misstated_auth,unsure,unsure,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+8487104,8514663,40340,mischaracterized_auth,,yes,plaintiff_side,t,true,binding_law,plaintiff_side,f,v1
+8495267,8522790,2024,quote_out_of_context,yes,yes,plaintiff_side,,unsure,binding_law,other_or_unclear,f,v1
+8498650,8526167,11570,mischaracterized_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+8664088,8681050,5207,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+8692608,8709423,57788,misquoted,yes,yes,judge,,true,binding_law,judge,f,v2
+8700141,8716948,18466,authority_not_exist,unsure,unsure,defendant_side,,true,binding_law,defendant_side,f,v1
+8700252,8717059,60396,authority_not_exist,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+8705783,8722587,6950,misstated_auth,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1
+8721395,8738163,21619,misstated_auth,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1
+8744577,8761207,14239,omitted_from_quotation,no,no,government_civil,,true,binding_law,government_civil,f,v1
+8773340,8789411,8375,misquoted,,no,other_or_unclear,f,false,record_or_testimony,not_applicable,f,v1
+8876639,8890435,2268,mischaracterized_auth,no,no,prosecution,,false,none,not_applicable,f,v1
+8910875,8921963,1259,misquoted,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1
+8912917,8923716,13404,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+8941309,8950543,17947,mischaracterized_auth,unsure,unsure,government_civil,,false,none,not_applicable,f,v1
+9226134,9231323,64093,fake_authority,unsure,unsure,judge,,false,none,not_applicable,f,v1
+9321747,9326437,4605,misquoted,,no,other_or_unclear,f,false,none,not_applicable,f,v1
+9392619,9397143,10990,misquoted,,unsure,judge,t,true,binding_law,judge,f,v2
+9412572,9417096,20201,selectively_quoted,yes,yes,criminal_defense,,true,binding_law,criminal_defense,f,v1
+9429356,111017,6793,quote_out_of_context,yes,yes,judge,,true,binding_law,judge,f,v1
+9442472,225173,28832,quote_out_of_context,yes,yes,criminal_defense,,true,binding_law,criminal_defense,f,v1
+9444659,236992,13707,authority_not_exist,no,no,judge,,false,none,not_applicable,f,v1
+9453495,279622,2709,fake_authority,no,no,plaintiff_side,,false,none,not_applicable,f,v1
+9460667,319775,61152,quote_out_of_context,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+9466247,371378,37510,quote_out_of_context,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+9475739,481687,43884,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+9488992,714855,1047,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+9498634,793046,13125,selectively_quoted,unsure,unsure,judge,,false,record_or_testimony,not_applicable,f,v1
+9499997,799976,67026,omitted_from_quotation,,no,judge,f,false,none,not_applicable,f,v1
+9501191,807041,16898,mischaracterized_auth,unsure,unsure,judge,,false,none,not_applicable,f,v2
+9549261,1177780,5271,quote_out_of_context,unsure,unsure,judge,,true,binding_law,judge,f,v1
+9566379,1219864,10771,authority_not_exist,yes,yes,defendant_side,,true,binding_law,defendant_side,t,v2
+9650442,1542665,41158,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+9654825,1575517,23616,misrepresented_auth,no,no,defendant_side,,false,none,not_applicable,f,v1
+9656606,1587246,107447,quote_out_of_context,yes,yes,criminal_defense,,true,binding_law,criminal_defense,f,v1
+9661814,1632202,6050,misstated_auth,yes,yes,judge,,true,binding_law,judge,f,v1
+9677757,1752810,4240,misstated_auth,,unsure,judge,t,true,binding_law,judge,f,v1
+9693158,1897115,7238,authority_not_exist,unsure,unsure,judge,,false,none,not_applicable,f,v1
+9732307,2180966,124975,quote_out_of_context,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1
+9743471,2236431,3547,misstated_auth,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1
+9748539,2276228,273,authority_not_exist,unsure,unsure,judge,,false,none,not_applicable,f,v1
+9749724,2285141,48888,misquoted,yes,yes,judge,,true,binding_law,judge,f,v1
+9760823,2372332,7683,quote_out_of_context,yes,yes,judge,,true,binding_law,judge,f,v1
+9761946,2378123,4950,omitted_from_quotation,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+9778563,2464468,5877,quote_out_of_context,yes,yes,judge,,true,binding_law,judge,f,v1
+9790010,2605015,20163,fake_authority,no,no,judge,,false,none,not_applicable,f,v1
+9813464,2968919,26632,quote_out_of_context,,yes,judge,t,true,binding_law,judge,f,v1
+9838825,9425200,97151,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+9839955,9426330,11828,authority_not_exist,yes,yes,criminal_defense,,true,binding_law,criminal_defense,f,v2
+9877342,4409159,169095,misstated_auth,unsure,unsure,judge,,false,none,not_applicable,f,v1
+9910556,9452731,442336,quote_out_of_context,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+9912491,9454666,73745,mischaracterized_auth,yes,yes,judge,,true,binding_law,judge,f,v2
+9949099,9482486,40122,selectively_quoted,,no,plaintiff_side,f,false,record_or_testimony,not_applicable,f,v1
+9955157,9488544,7828,omitted_from_quotation,unsure,unsure,other_or_unclear,,false,none,not_applicable,f,v1
+9959815,9493202,48606,misquoted,no,no,prosecution,,false,none,not_applicable,f,v1
+9976170,9509557,79046,misquoted,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v2
+10044040,9577427,2842,mischaracterized_auth,yes,yes,plaintiff_side,,true,agency_guidance,plaintiff_side,f,v1
+10116442,9649829,13926,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+10121014,9654401,3973,authority_not_exist,,no,plaintiff_side,f,false,none,not_applicable,f,v1
+10121325,9654712,15731,misrepresented_auth,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1
+10123914,9657301,39416,quote_out_of_context,yes,yes,government_civil,,true,binding_law,defendant_side,f,v1
+10141540,9674927,4435,omitted_from_quotation,,no,other_or_unclear,f,false,none,not_applicable,f,v1
+10148642,9682030,38052,misquoted,no,no,judge,,false,record_or_testimony,not_applicable,f,v1
+10149099,9682487,3253,mischaracterized_auth,,no,plaintiff_side,f,false,none,not_applicable,f,v1
+10179329,9712717,46372,misrepresented_auth,no,no,government_civil,,false,none,not_applicable,f,v1
+10183631,9717019,37245,mischaracterized_auth,no,no,plaintiff_side,,false,record_or_testimony,not_applicable,f,v1
+10204886,9738274,4993,misquoted,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+10236695,9770083,28601,selectively_quoted,no,no,other_or_unclear,,false,record_or_testimony,not_applicable,f,v1
+10242201,9775589,23106,quote_out_of_context,no,no,defendant_side,,false,none,not_applicable,f,v1
+10269732,9803120,5084,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+10281839,9815227,3599,fake_authority,no,no,pro_se,,false,none,not_applicable,f,v1
+10327159,9860548,55670,authority_not_exist,yes,yes,government_civil,,true,binding_law,plaintiff_side,f,v1
+10332753,9866143,30197,misquoted,unsure,unsure,plaintiff_side,,true,binding_law,government_civil,f,v2
+10336645,9870035,39893,misrepresented_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+10349221,9882611,7955,selectively_quoted,unsure,unsure,defendant_side,,false,record_or_testimony,not_applicable,f,v1
+10365808,9899198,48832,misquoted,no,no,criminal_defense,,false,none,not_applicable,f,v1
+10373162,9906552,29197,mischaracterized_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+10388563,9921954,7825,misstated_auth,,yes,pro_se,t,true,binding_law,pro_se,f,v1
+10403193,9936584,122984,misquoted,no,no,judge,,false,record_or_testimony,not_applicable,f,v1
+10428089,9961480,12743,misrepresented_auth,yes,yes,pro_se,,true,binding_law,pro_se,f,v1
+10432112,9965503,28896,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+10437508,9970899,9152,misrepresented_auth,,unsure,other_or_unclear,f,false,record_or_testimony,not_applicable,f,v1
+10451630,9985021,45474,misquoted,no,no,plaintiff_side,,false,record_or_testimony,not_applicable,f,v1
+10461620,9995012,59231,misstated_auth,,unsure,defendant_side,f,false,none,not_applicable,f,v1
+10490454,10023853,33043,selectively_quoted,yes,yes,government_civil,,true,binding_law,government_civil,f,v1
+10633542,10166946,10211,misquoted,,unsure,pro_se,f,false,none,not_applicable,f,v1
+10637670,10171074,58649,misquoted,unsure,unsure,prosecution,,false,none,not_applicable,f,v1
+10659074,10192480,4397,misquoted,yes,yes,pro_se,,true,binding_law,pro_se,f,v1
+10688691,10222101,19223,misrepresented_auth,no,no,plaintiff_side,,false,none,not_applicable,f,v1
+10694896,10228306,17893,misquoted,,no,defendant_side,f,false,record_or_testimony,not_applicable,f,v1
+10711854,10245264,18500,misquoted,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1
+10719632,10253042,10067,authority_not_exist,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v2
+10730704,10264114,21080,selectively_quoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v1
+10733760,10267170,13287,authority_not_exist,,yes,pro_se,t,true,binding_law,pro_se,f,v1
+10755926,10289338,20308,misrepresented_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+10783593,10317005,49281,mischaracterized_auth,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1
+10785687,10319099,3174,generative_ai,unsure,unsure,defendant_side,,true,binding_law,defendant_side,t,v1
+10812689,10346101,12989,generative_ai,yes,yes,pro_se,,true,binding_law,pro_se,t,v1
+10824344,10357756,9508,fake_authority,unsure,unsure,pro_se,,true,binding_law,pro_se,t,v1
+10837690,10371102,15528,misquoted,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+10838482,10371894,16815,authority_not_exist,unsure,unsure,other_or_unclear,,true,binding_law,other_or_unclear,t,v1
+10845070,10378482,11915,misrepresented_auth,unsure,unsure,defendant_side,,true,binding_law,defendant_side,f,v1
+10851456,10384868,5478,fake_authority,unsure,unsure,pro_se,,false,none,not_applicable,f,v1
+11053293,10586705,42681,authority_not_exist,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+11059836,10593248,41029,fake_authority,yes,yes,pro_se,,true,binding_law,pro_se,t,v1
+11061055,10594467,9786,misrepresented_auth,unsure,unsure,defendant_side,,true,binding_law,defendant_side,f,v1
+11062720,10596132,12193,misquoted,unsure,unsure,defendant_side,,false,none,not_applicable,f,v1
+11067941,10601353,29627,misstated_auth,yes,yes,judge,,true,binding_law,judge,f,v1
+11068867,10602279,7392,quote_out_of_context,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1
+11086508,10619920,47832,generative_ai,,yes,pro_se,t,true,binding_law,pro_se,t,v1
+11088740,10622152,47937,fake_authority,no,no,defendant_side,,false,none,not_applicable,f,v1
+11101049,10634462,94,fake_authority,unsure,unsure,pro_se,,true,binding_law,pro_se,t,v1
+11111756,10645169,6256,omitted_from_quotation,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+11112848,10646261,16357,misstated_auth,,yes,plaintiff_side,t,true,binding_law,plaintiff_side,f,v1
+11115373,10648786,2802,generative_ai,unsure,unsure,pro_se,,true,binding_law,pro_se,t,v1
+11116803,10650216,1634,generative_ai,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,t,v1
+11175980,10709393,5609,fake_authority,unsure,unsure,pro_se,,false,none,not_applicable,f,v1
+11198096,10731511,45701,hallucinated,,yes,pro_se,t,true,binding_law,pro_se,f,v1
+11198346,10731761,2536,hallucinated,unsure,unsure,other_or_unclear,,true,binding_law,other_or_unclear,t,v1
+11201958,10735373,5362,fake_authority,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+11202202,10735617,15392,fake_authority,yes,yes,pro_se,,true,binding_law,pro_se,t,v1
+11208173,10741588,4790,fake_authority,,unsure,pro_se,t,true,binding_law,pro_se,t,v1
+11211376,10744791,6221,fake_authority,unsure,unsure,pro_se,,true,binding_law,pro_se,t,v1
+11214662,10748077,16213,fake_authority,,yes,pro_se,t,true,binding_law,pro_se,t,v1
+11215690,10749105,21735,mischaracterized_auth,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,f,v2
+11217056,10750471,8722,misquoted,unsure,unsure,judge,,false,none,not_applicable,f,v1
+11222791,10756206,10133,mischaracterized_auth,unsure,unsure,plaintiff_side,,false,none,not_applicable,f,v1
+11225047,10758462,34044,generative_ai,yes,yes,pro_se,,true,binding_law,pro_se,t,v1
+11226688,10760103,5667,generative_ai,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+11234655,10768070,11911,hallucinated,unsure,unsure,other_or_unclear,,true,binding_law,other_or_unclear,t,v1
+11261805,10795155,7747,fake_authority,yes,yes,pro_se,,true,binding_law,pro_se,t,v1
+11265909,10799235,20153,quote_out_of_context,,yes,plaintiff_side,t,true,binding_law,plaintiff_side,f,v1
+11278345,10811593,31835,misquoted,yes,yes,pro_se,,true,binding_law,pro_se,t,v1
+11289162,10822390,19549,misrepresented_auth,yes,yes,defendant_side,,true,binding_law,defendant_side,f,v1
+11306879,10839535,4151,misstated_auth,yes,yes,plaintiff_side,,true,binding_law,pro_se,t,v1
+11311447,10845631,12519,misrepresented_auth,yes,yes,defendant_side,,true,binding_law,other_or_unclear,f,v1
+11317303,10849923,38912,fake_authority,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,t,v1
+11332235,10864790,1791,generative_ai,no,no,pro_se,,unsure,none,pro_se,f,v1
+11334234,10866780,10673,hallucinated,unsure,unsure,other_or_unclear,,false,none,not_applicable,f,v1
+11337639,10870182,4349,authority_not_exist,,unsure,defendant_side,f,false,none,not_applicable,f,v1
+11341330,10873859,1764,generative_ai,no,no,pro_se,,false,none,not_applicable,f,v1
+11347918,10880399,5340,fake_authority,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+11348307,10880787,35990,generative_ai,yes,yes,plaintiff_side,,true,binding_law,pro_se,t,v2
+11348528,10881008,23663,generative_ai,yes,yes,plaintiff_side,,true,binding_law,pro_se,t,v1
+11362873,10895345,12883,authority_not_exist,unsure,unsure,pro_se,,true,binding_law,pro_se,t,v2
+11368898,10901370,17784,fake_authority,unsure,unsure,pro_se,,false,none,not_applicable,f,v1
+11370805,10903277,2813,generative_ai,unsure,unsure,plaintiff_side,,true,binding_law,pro_se,t,v1
+11373708,10906180,1376,authority_not_exist,no,no,government_civil,,false,none,not_applicable,f,v1
+11388500,10920964,588,generative_ai,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+11389516,10921980,3111,misquoted,unsure,unsure,pro_se,,false,none,not_applicable,f,v1
+11391784,10924248,558,generative_ai,unsure,unsure,plaintiff_side,,true,binding_law,pro_se,t,v1
+11397186,10929646,18256,misquoted,yes,yes,judge,,true,binding_law,judge,f,v1
+11399237,10931696,5680,authority_not_exist,yes,yes,pro_se,,true,binding_law,pro_se,t,v1
+11401789,10934222,8002,misquoted,yes,yes,plaintiff_side,,true,binding_law,plaintiff_side,t,v1
+11418517,10950926,1197,generative_ai,unsure,unsure,pro_se,,true,binding_law,pro_se,t,v1
+11420074,10952480,6590,generative_ai,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+11421273,10953674,14017,misstated_auth,yes,yes,pro_se,,true,binding_law,pro_se,t,v1
+11425336,10957731,16769,generative_ai,yes,yes,criminal_defense,,true,binding_law,criminal_defense,f,v2
+11430626,10963144,11461,fake_authority,yes,yes,other_or_unclear,,true,binding_law,pro_se,t,v1
+11433782,10966171,38527,generative_ai,no,no,other_or_unclear,,false,none,not_applicable,f,v1
+11439862,10972238,6902,hallucinated,,yes,other_or_unclear,t,true,binding_law,other_or_unclear,t,v1
+11446910,10979250,3001,generative_ai,unsure,unsure,defendant_side,,unsure,none,other_or_unclear,f,v2

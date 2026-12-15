@@ -11,7 +11,8 @@
 --
 -- Privacy rules applied here:
 --   * No opinion text, snippet or context column is exported.
---   * Rows where any rater says the filer was pro se get empty name and reason fields.
+--   * Rows where any rater says the filer was pro se get empty name fields.
+--   * No model's free-text reason is exported.
 --   * Hit rows use a stable key (opinion_id, pattern). The internal hit_id
 --     renumbers whenever step 1 is rerun. (opinion_id, match_pos) is NOT unique:
 --     two patterns can match at the same position.
@@ -34,8 +35,8 @@ FROM :"schema".misquote_hits WHERE truth IS NOT NULL \gset
 
 ---------------------------------------------------------------------------
 -- 0. Clusters where ANY rater says the filer was pro se: Jev (role), Sonnet (who)
---    or the hand label (true_role). Names and free-text reasons are withheld for
---    these clusters in every export.
+--    or the hand label (true_role). Names are withheld for these clusters in
+--    every export.
 ---------------------------------------------------------------------------
 CREATE TEMP VIEW x_pro_se_clusters AS
 SELECT DISTINCT h.cluster_id
@@ -172,16 +173,12 @@ SELECT
     WHEN 'msgbatch_01Bu8QcpZR3e29Kp98uLoDji' THEN 'v1'
     WHEN 'msgbatch_01MVPLYS5ZzhQf3GHVvZmNio' THEN 'v2'
     WHEN 'msgbatch_016LA53wfaqrPQywm3kntefA' THEN 'v2'
-  END                                        AS settings_version,
-  CASE
-    WHEN ps.cluster_id IS NOT NULL THEN NULL
-    ELSE s.reason
-  END                                        AS sonnet_reason
+  END                                        AS settings_version
+  -- Sonnet's free-text reason is not exported: it can name real people.
 FROM :"schema".sonnet_checks s
 JOIN :"schema".misquote_hits h USING (hit_id)
 LEFT JOIN :"schema".checker_sample cs USING (hit_id)
 LEFT JOIN :"schema".misquote_verdicts v USING (hit_id)
-LEFT JOIN x_pro_se_clusters ps ON ps.cluster_id = h.cluster_id
 WHERE s.error IS NULL;
 
 \copy (SELECT * FROM x_sonnet ORDER BY opinion_id, pattern) TO 'validation/sonnet_checks.csv' WITH (FORMAT csv, HEADER)
@@ -282,13 +279,16 @@ ORDER BY CASE era WHEN 'pre_ai' THEN 1 WHEN 'early_ai' THEN 2 ELSE 3 END, findin
 ) TO STDOUT WITH (FORMAT csv, HEADER) \g data/results/E_role.csv
 
 -- F. F lists first parties. The query is wrapped, unchanged, so that a row's
---    top_first_party is withheld when any finding behind it is pro se by any rater.
+--    top_first_party is withheld when any finding behind it is pro se by any rater,
+--    unless the party is a government (United States, State, People, Commonwealth).
+--    Only private persons are withheld.
 COPY (
 SELECT f.court_type, f.era, f.findings, f.distinct_first_parties,
        CASE WHEN EXISTS (SELECT 1 FROM :"schema".findings_final ff
                           JOIN x_pro_se_clusters ps USING (cluster_id)
                          WHERE ff.yr >= 1950 AND ff.court_type = f.court_type
                            AND ff.era = f.era AND ff.first_party = f.top_first_party)
+             AND f.top_first_party !~* '^(the )?(united states|state|people|commonwealth|government)( of .*)?$'
             THEN NULL ELSE f.top_first_party END AS top_first_party,
        f.top_n, f.top_share_pct
 FROM (

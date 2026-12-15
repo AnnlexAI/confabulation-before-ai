@@ -27,9 +27,10 @@ Where Sonnet and the hand label disagreed, the passage was reread and the hand l
 | File | Rows | What it is |
 |---|---:|---|
 | `hand_labels.csv` | 50 | The hand-labeled hits: stratum, Jev's verdict and role, the original and adjudicated labels, and the hand-assigned role |
-| `sonnet_checks.csv` | 350 | Sonnet's verdict, authority type, role, fabricated-authority flag and one-sentence reason for every checked hit, with the Jev verdict and the hand label alongside |
+| `sonnet_checks.csv` | 350 | Sonnet's verdict, authority type, role and fabricated-authority flag for every checked hit, with the Jev verdict and the hand label alongside |
+| `recall.md` | | How the recall estimate is computed from `sonnet_checks.csv` and the pile sizes |
 
-Review notes written during hand labeling are not published.
+Review notes written during hand labeling are not published, and neither are Sonnet's one-sentence reasons: both are free text that can name real people. `sql/00_setup.sql` loads `hand_labels.csv` back into a study schema.
 
 ## Sonnet settings versions
 
@@ -44,9 +45,22 @@ As they appear in the repository README:
 
 | Measure | Result |
 |---|---|
-| Precision of "yes" verdicts | 98 of 100 (95% CI 93.0–99.4%) |
-| Recall among the 22,477 search hits | about 85% |
+| Precision of "yes" verdicts | 96 to 98 of 100 |
+| Recall among the 22,477 search hits | about 85% (84–87%) |
 | Second rater vs. adjudicated hand labels | 49 of 50 agree, Cohen's κ = 0.96 |
 | Range of the headline ratio across sensitivity checks | 3.2× to 3.4× |
 
-From the files here: Sonnet agrees with the adjudicated hand label on 49 of 50 hits (κ = 0.960; Sonnet was unsure on none). On the 100 hits from Jev's `yes` pile, Sonnet's verdicts are 96 TRUE, 2 FALSE and 2 UNSURE. The precision figure counts the result after adjudication of the disagreements, which is not in these files. The interval is the Wilson score interval. The sensitivity range comes from `data/results/G_sensitivity.csv`.
+## Precision
+
+On the 100 hits from Jev's `yes` pile, Sonnet's verdicts are 96 TRUE, 2 FALSE and 2 UNSURE. The 4 hits Sonnet did not confirm were reviewed by hand, and the study reported precision of 98 of 100. The review sheet for those hits survives, but its final-call column was never filled in, and the calls were not stored in the database either. So the repository reports a range:
+
+- **96 of 100** (95% Wilson interval 90.2–98.4%), counting only the hits Sonnet confirmed;
+- **98 of 100** (93.0–99.4%), as reported after the hand review.
+
+## Recall
+
+About 86% (84–87%, depending on how Sonnet's UNSURE verdicts are counted), from the 300-hit second-rater sample weighted by pile size. The study reported "about 85%", which falls inside that range. The calculation and its uncertainty are in `recall.md`.
+
+## Other figures
+
+Sonnet agrees with the adjudicated hand label on 49 of 50 hits (κ = 0.960; Sonnet was unsure on none). The sensitivity range comes from `data/results/G_sensitivity.csv`.

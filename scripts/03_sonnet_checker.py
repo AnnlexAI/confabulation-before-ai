@@ -9,7 +9,7 @@ hand labels. Results go to sonnet_checks; agreement is reported against the
 hand labels (misquote_hits.truth) and against Jev's verdict.
 
 Inputs:  <schema>.misquote_hits, <schema>.misquote_verdicts (steps 1-2), and
-         <schema>.label_sample (the 50 hand-labeled hits; see validation/README.md).
+         <schema>.label_sample (the 50 hand-labeled hits; created by sql/00_setup.sql).
 Outputs: <schema>.checker_sample, <schema>.sonnet_checks; files
          sonnet_checker_last_batch.txt and checker_disagreements.csv in the
          current directory (both gitignored).

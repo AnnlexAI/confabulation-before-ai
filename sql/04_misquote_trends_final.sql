@@ -4,8 +4,8 @@
 --
 -- Inputs:  in the study schema (psql variable "schema", default research):
 --          misquote_hits, misquote_verdicts (from steps 1 and 2), and
---          decisions_per_year (per-year decision counts; NOT created by this
---          script, see docs/schema.md).
+--          decisions_per_year (per-year decision counts; created by
+--          sql/00_setup.sql, not by this script).
 --          CourtListener tables search_court, search_opinioncluster, search_docket.
 -- Outputs: tables court_types, decisions_by_ctype_era (cached: created only if
 --          missing) and findings_final in the study schema; results tables 0 and

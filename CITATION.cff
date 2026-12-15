@@ -3,10 +3,10 @@ message: "If you use this data or code, please cite it as below."
 title: "Confabulation Before AI: Court Findings of Misquoted and Nonexistent Legal Authority, 2000–2026"
 type: dataset
 authors:
-  - family-names: "[AUTHOR_FAMILY_NAME]"
-    given-names: "[AUTHOR_GIVEN_NAMES]"
+  - family-names: "Hall"
+    given-names: "Doug"
     affiliation: "Annlex Systems LLC"
-repository-code: "[REPO_URL]"
+repository-code: "https://github.com/AnnlexAI/confabulation-before-ai"
 url: "https://annlex.com/research/confabulation-before-ai/"
 license:
   - MIT

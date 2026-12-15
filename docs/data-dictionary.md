@@ -4,7 +4,7 @@ Every column of every CSV in `data/` and `validation/`. Booleans are written `t`
 
 The scripts that produce these files are in `sql/` and `scripts/`, and `sql/export_public_data.sql` writes them. No file contains opinion text, snippets or surrounding context. Every finding links to the opinion instead.
 
-**Name withholding.** Where any rater says the filer was pro se (Jev's `role`, Sonnet's `who` or the hand-assigned `true_role`, on any hit in the same cluster), `case_name`, `first_party` and `sonnet_reason` are left empty. The links stay.
+**Name withholding.** Where any rater says the filer was pro se (Jev's `role`, Sonnet's `who` or the hand-assigned `true_role`, on any hit in the same cluster), `case_name` and `first_party` are left empty. The links stay. In Table F, `top_first_party` is withheld on the same rule, except for government parties (United States, State, People, Commonwealth). No model's free-text reason is published.
 
 **Eras.** `pre_ai` = filed through 2022, `early_ai` = 2023, `ai_mainstream` = 2024 onward.
 
@@ -85,7 +85,7 @@ Each file is one results table from `sql/04_misquote_trends_final.sql`, with the
 | `C_by_year.csv` | C. Year-by-year series, 2000 on (the last year is partial) | yr, decisions, findings (era-neutral), per_10k, fabrication_per_10k, other_per_10k, sanctioned (count), court_says_ai (count) |
 | `D_court_type_by_era.csv` | D. Court type × era | court_type, era, findings (era-neutral), decisions, per_10k, pct_sanctioned, pct_pro_se. The percentages are over all the row's findings, including AI-wording-only ones. |
 | `E_role.csv` | E. Who made the misrepresentation, by era | era, role (Jev role; `pro_se` overrides), findings, pct_of_era |
-| `F_concentration.csv` | F. Is one filer driving a row? (rows with 5+ findings, top 25 by share) | court_type, era, findings, distinct_first_parties, top_first_party (empty when withheld), top_n, top_share_pct |
+| `F_concentration.csv` | F. Is one filer driving a row? (rows with 5+ findings, top 25 by share) | court_type, era, findings, distinct_first_parties, top_first_party (empty when withheld or when the cases have no first party; government parties are never withheld), top_n, top_share_pct |
 | `G_sensitivity.csv` | G. Sensitivity: counting Jev `unsure` as findings too | era, yes_only_per_10k, yes_plus_unsure_per_10k |
 
 ## validation/hand_labels.csv
@@ -126,4 +126,3 @@ The second rater's verdicts: 350 rows, one per checked hit. Rows where the reque
 | sonnet_who | text | Who made it, per Sonnet | Role list plus `not_applicable` |
 | fabricated_authority | boolean | Sonnet says the cited authority or quotation doesn't exist at all | t / f |
 | settings_version | text | Checker settings that produced the row; see `validation/README.md` | `v1`, `v2` |
-| sonnet_reason | text | Sonnet's one-sentence reason (model-written, under 30 words); empty when withheld | |

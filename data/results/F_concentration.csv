@@ -13,10 +13,10 @@ federal special,ai_mainstream,20,18,,3,15.0
 state appellate,early_ai,46,35,people,6,13.0
 state supreme,pre_ai,662,496,state,84,12.7
 state specialty,pre_ai,11,11,n.c. acupuncture licensing bd.,1,9.1
-state appellate,pre_ai,1111,837,,92,8.3
+state appellate,pre_ai,1111,837,state,92,8.3
 state supreme,early_ai,13,13,"national union fire insurance company of pittsburgh, pa",1,7.7
 state trial,pre_ai,41,37,"",3,7.3
-federal district,pre_ai,1067,923,,65,6.1
+federal district,pre_ai,1067,923,united states,65,6.1
 federal bankruptcy,pre_ai,108,105,in re moore,2,1.9
 federal district,early_ai,117,113,johnson,2,1.7
 federal special,pre_ai,121,119,stockton east water district,2,1.7
